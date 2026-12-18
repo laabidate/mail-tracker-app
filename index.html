@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffefa">
+  <title>Mail Tracker for Gmail · Download &amp; installation guide</title>
+  <meta name="description" content="Get open notifications and track link clicks in Gmail. Download Mail Tracker and follow the visual setup guide for Chrome, Brave, Opera or Edge.">
+  <meta property="og:title" content="Mail Tracker for Gmail">
+  <meta property="og:description" content="Choose your desktop browser and follow the illustrated guide to your first tracked email.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="brand/mail-tracker-icon.svg">
+  <link rel="preload" href="brand/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+    <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="checks" viewBox="0 0 24 24"><path d="m1 12 5 5L16 6m-5 9 2 2L23 6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-2 2-2a4.5 4.5 0 0 1 6.5 6.5l-2 2m-4.5 3.5-2 2a4.5 4.5 0 0 1-6.5-6.5l2-2"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10q0 2 2 2"/></symbol>
+    <symbol id="gmail" viewBox="0 0 32 24">
+      <path fill="#4285f4" d="M0 5v17a2 2 0 0 0 2 2h5V10z"/><path fill="#34a853" d="M32 5v17a2 2 0 0 1-2 2h-5V10z"/>
+      <path fill="#ea4335" d="m7 2 9 7 9-7v8l-9 7-9-7z"/><path fill="#c5221f" d="M0 5V3.7C0 .4 3.2-1 5.6 1L7 2v8L0 5"/><path fill="#fbbc04" d="M32 5V3.7C32 .4 28.8-1 26.4 1L25 2v8l7-5"/>
+    </symbol>
+  </svg>
+  <header class="topbar wrap">
+    <a class="logo" href="#top"><img src="brand/mail-tracker-icon.svg" width="38" height="38" alt="">Mail Tracker</a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <button class="as-link" data-guide>Install guide</button>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#download" class="pill top-cta">Get extension <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg></a>
+  </header>
+
+  <main>
+    <section class="intro wrap" aria-labelledby="headline">
+      <div class="title-group">
+        <img src="brand/letter.svg" class="sticker letter" alt="" width="240" height="228">
+        <img src="brand/bell.svg" class="sticker bell" alt="" width="240" height="228">
+        <div class="gmail-label"><svg aria-hidden="true" width="20" height="16"><use href="#gmail"/></svg> Built for Gmail</div>
+        <h1 id="headline">Know when your<br>emails are <span>opened.<svg viewBox="0 0 300 19" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16Q75 -7 218 4Q267 7 297 15Q301 18 294 18Q151 1 9 19Q-1 20 3 16" fill="#ffc13c"/></svg></span></h1>
+        <p class="subtitle">Track email opens and link clicks, and get real&#8209;time<br class="wide"> notifications right inside Gmail.</p>
+      </div>
+      <div id="download" class="download">
+        <fieldset>
+          <legend>Choose your browser</legend>
+          <div class="choices">
+            <label class="chrome">
+              <input type="radio" name="browser" value="chrome" checked>
+              <img src="brand/chrome.png" alt="" width="54" height="54">
+              <span>Chrome</span><i aria-hidden="true"></i>
+            </label>
+            <label class="brave">
+              <input type="radio" name="browser" value="brave">
+              <img src="brand/brave.png" alt="" width="54" height="54">
+              <span>Brave</span><i aria-hidden="true"></i>
+            </label>
+            <label class="opera">
+              <input type="radio" name="browser" value="opera">
+              <img src="brand/opera.png" alt="" width="54" height="54">
+              <span>Opera</span><i aria-hidden="true"></i>
+            </label>
+            <label class="edge">
+              <input type="radio" name="browser" value="edge">
+              <img src="brand/edge.png" alt="" width="54" height="54">
+              <span>Edge</span><i aria-hidden="true"></i>
+            </label>
+          </div>
+        </fieldset>
+        <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
+        <div class="actions">
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.3.15.zip" download>
+            <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
+            <span id="download-text" aria-live="polite">Download for Chrome</span>
+          </a>
+          <button class="pill guide-link" data-guide>
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M10 7.5v9l7-4.5z"/></svg>
+            View install guide
+          </button>
+        </div>
+        <p class="meta"><span id="version">v0.3.15</span> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="access">Sign in to the extension with an email your administrator has approved.</p>
+        <p role="alert" id="download-error" hidden></p>
+        <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
+      </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="feature-title">
+      <h2 id="feature-title">After you hit <em>send.</em></h2>
+      <div class="feature-grid">
+        <article class="opens">
+          <h3>See opens in Sent</h3>
+          <p>Check the marks beside each tracked email to see whether an open was detected.</p>
+          <div class="inbox example" aria-hidden="true">
+            <div><svg width="20" height="16"><use href="#gmail"/></svg> Sent</div>
+            <div><span class="person">JD</span> Jamie <span>Project brief</span> <svg class="icon"><use href="#checks"/></svg></div>
+            <div><span class="person">AL</span> Alex <span>Friday meeting</span> <svg class="icon" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></div>
+          </div>
+        </article>
+        <article class="clicks">
+          <h3>Follow link clicks</h3>
+          <p>Turn on link tracking to see when someone clicks a link you shared.</p>
+          <div class="url-example example" aria-hidden="true">
+            <span><svg class="icon"><use href="#link"/></svg> Project proposal</span>
+            <strong>2 clicks</strong>
+            <svg class="pointer" viewBox="0 0 32 36"><path d="M3 2 28 19 17 21 12 32Z" fill="#191722" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+        </article>
+        <article class="alerts">
+          <div><h3>Get notified as you work</h3>
+          <p>Open alerts help you decide when to follow up. You can switch tracking off for individual messages.</p></div>
+          <div class="notice example" aria-hidden="true">
+            <img src="brand/mail-tracker-icon.svg" width="40" height="40" alt="">
+            <div><strong>Mail Tracker</strong><br>“Project brief” was opened</div><small>now</small>
+          </div>
+        </article>
+      </div>
+      <p class="fineprint">Illustrative activity. Image caching and automatic previews can affect open signals.</p>
+    </section>
+
+    <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions, <em>answered.</em></h2>
+      <details><summary>Why do I need to install the extension manually?</summary>
+        <p>Mail Tracker is distributed as a ZIP outside browser stores. Extract it to a permanent folder, then load that folder from your desktop browser’s extensions page. Only load files you trust. <button class="as-link" data-guide>Open the visual guide</button></p>
+      </details>
+      <details><summary>Which email should I use to sign in?</summary>
+        <p>Use the email your administrator has already enabled in the Mail Tracker dashboard. Sign in from the extension icon on the computer and browser profile you plan to keep using. Switching profiles or devices can temporarily block access.</p>
+      </details>
+      <details><summary>How do I know if tracking is working?</summary>
+        <p>Reload Gmail after signing in. Compose a message and check that the control beside Send says <strong>Tracked</strong>. After sending, look for the subject under <strong>Last 3 emails</strong> in Mail Tracker. You can check this before the recipient opens the email.</p>
+      </details>
+      <details><summary>Does an open mean someone read my email?</summary>
+        <p>An open is a signal that a tracking image loaded. Image blocking, privacy tools and caching can hide opens or trigger them automatically. A signal cannot prove who read a message.</p>
+      </details>
+      <details><summary>What if I can’t find Load unpacked?</summary>
+        <p>Enable Developer mode on the extensions page for your browser. In Edge, expand the side menu if it is hidden. If your organization manages your browser, it may restrict manual installation. Check with your IT team.</p>
+      </details>
+      <details><summary>Can I remove the downloaded files?</summary>
+        <p>Keep the extracted folder in place while you use Mail Tracker. You can delete the original ZIP once setup is complete. To uninstall, open your browser’s extensions page and select Remove on Mail Tracker.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#top" class="logo"><img src="brand/mail-tracker-icon.svg" width="32" height="32" alt="">Mail Tracker</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+    <a href="#download">Get extension ↑</a>
+  </footer>
+
+  <dialog id="guide" aria-labelledby="step-title">
+    <div class="guide-shell">
+      <div class="guide-header">
+        <strong>Install guide</strong>
+        <div class="browser-select">
+          <img id="guide-logo" src="brand/chrome.png" alt="" width="20" height="20">
+          <select aria-label="Browser for installation guide" id="guide-browser">
+            <option value="chrome">Chrome</option><option value="brave">Brave</option>
+            <option value="opera">Opera</option><option value="edge">Edge</option>
+          </select>
+        </div>
+        <button id="close-guide" aria-label="Close guide" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div id="guide-body">
+        <div class="progress" aria-hidden="true"></div>
+        <div class="guide-main">
+          <div id="visual" aria-hidden="true"></div>
+          <div class="step-copy" aria-live="polite" aria-atomic="true">
+            <div id="counter"></div><h2 id="step-title"></h2><p id="step-text"></p>
+            <div id="step-extra"></div>
+          </div>
+        </div>
+      </div>
+      <div class="guide-footer">
+        <button id="back" class="pill"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg> Back</button>
+        <button id="restart" class="as-link">Start over</button>
+        <button id="next" class="pill"><span>Next</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

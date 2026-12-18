@@ -1,0 +1,12 @@
+{
+  "version": "0.3.15",
+  "latest_version": "0.3.15",
+  "release_date": "2026-12-18",
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.3.15.zip",
+  "sha256": "b6b70cf21e73c983ad9bdbc3d8f81e5bcc830509870a24edb086ebd7348b46b0",
+  "changelog": "Google account photos, notification sound choices and volume, synchronized unread counts, responsive layouts and in-app update announcements.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.3.15.zip",
+  "firefox_sha256": "8d870f1ca52793d51e89ab4739b8dec1393de5365c73decc91d60f8f3c37d9b1",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.3.15.zip",
+  "safari_sha256": "607b3489079e5135b4420ace4e850c705c3e619529569503a3377e025f6162da"
+}

@@ -1,0 +1,200 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("brand/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  --ink: #18161e;
+  --paper: #fffefa;
+  --violet: #613cd2;
+  --faint: #e7e5e0;
+  --subtle: #595760;
+  font: 16px/1.5 "DM Sans", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+  scroll-padding-block-start: 30px;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, fieldset, legend { margin: 0; padding: 0 }
+body:has(dialog[open]) { overflow: hidden }
+a, button, select { color: inherit; font: inherit; cursor: pointer }
+a { text-decoration: none }
+button, fieldset, select { border: 0; background: none; padding: 0 }
+button:disabled { cursor: default; opacity: .42 }
+:focus-visible, .choices label:has(:focus-visible) { outline: 3px solid #6843e8; outline-offset: 5px }
+::selection { background: #dccafa; color: var(--ink) }
+[hidden] { display: none !important }
+.sprites { display: none }
+.icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
+.wrap { inline-size: min(1160px, 90%); margin-inline: auto }
+.logo, .pill, .gmail-label, .actions, .topbar nav, footer { display: flex; align-items: center }
+.topbar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding-block: 26px }
+.logo { font-weight: 800; font-size: 23px; letter-spacing: -.06em; gap: 10px; width: fit-content }
+.topbar nav { gap: clamp(20px,3vw,44px); font-size: 15px; font-weight: 600 }
+.topbar nav a:hover, .as-link:hover, footer a:not(.logo):hover { color: var(--violet); text-decoration: underline; text-underline-offset: 5px }
+.pill { justify-content: center; background: var(--ink); color: white; font-weight: 650; letter-spacing: -.018em; border-radius: 100px; gap: 11px; padding-inline: 25px; min-block-size: 50px; transition: transform .2s ease }
+.pill:not(:disabled):hover { transform: translateY(-2px); background: #36295d }
+.pill:not(:disabled):active { transform: scale(.98) }
+.top-cta { justify-self: end; font-size: 14px; min-block-size: 44px; padding-inline: 21px }
+.top-cta .icon { width: 17px }
+.intro { text-align: center; padding-block: clamp(40px,6vh,76px) 86px }
+.title-group { position: relative; isolation: isolate }
+.gmail-label { justify-content: center; margin-inline: auto; gap: 9px; font-weight: 600; font-size: 14px; background: white; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--faint); inline-size: fit-content; box-shadow: 0 2px 4px #1e162109 }
+h1 { font-size: clamp(51px,6.2vw,85px); line-height: 1.02; font-weight: 750; letter-spacing: -.063em; margin-block: 25px 28px }
+h1 span, h2 em { color: var(--violet); font-style: normal }
+h1 span { position: relative; white-space: nowrap }
+h1 span svg { position: absolute; inline-size: 98%; block-size: .18em; inset-inline-start: 2%; inset-block-end: .016em; z-index: -1 }
+.subtitle { color: var(--subtle); font-size: clamp(17px,1.43vw,21px); letter-spacing: -.023em; line-height: 1.48; max-inline-size: 590px; margin-inline: auto }
+.sticker { position: absolute; z-index: -1; inline-size: clamp(130px,16vw,213px); block-size: auto; pointer-events: none }
+.letter { inset-inline-start: 0; inset-block-start: 15%; transform: rotate(-3deg) }
+.bell { inset-inline-end: 0; inset-block-start: 22%; transform: rotate(3deg) }
+.download { inline-size: min(100%, 852px); margin: clamp(36px,5.4vh,66px) auto 0 }
+fieldset { min-inline-size: 0 }
+legend { font-size: 18px; line-height: 1.3; font-weight: 680; letter-spacing: -.036em; margin: 0 auto 22px }
+.choices { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px }
+.choices label {
+  position: relative; padding: 19px 20px; min-block-size: clamp(140px,11.5vw,163px); cursor: pointer; isolation: isolate;
+  display: flex; flex-direction: column; justify-content: space-between; align-items: start; overflow: hidden;
+  background: var(--tile); border-radius: 22px; text-align: start; font-weight: 700; font-size: 21px; letter-spacing: -.055em;
+  transition: transform .22s cubic-bezier(.2,.8,.35,1);
+}
+.choices label:has(:checked) { box-shadow: inset 0 0 0 2.5px var(--ink), 0 4px 0 var(--ink); transform: translateY(-4px) }
+.choices label:hover { transform: translateY(-6px) }
+.choices label:has(:checked):hover { transform: translateY(-6px) }
+.choices input { position: absolute; width: 1px; height: 1px; opacity: 0; inset-block-end: 25px }
+.choices i { border-radius: 100%; height: 22px; width: 22px; position: absolute; inset-inline-end: 19px; inset-block-end: 24px; border: 1.6px solid #18161e75 }
+.choices :checked ~ i { background: var(--ink); border-color: var(--ink) }
+.choices :checked ~ i::after { content: ""; position: absolute; inline-size: 9px; block-size: 5px; inset-inline-start: 4.5px; inset-block-start: 4.5px; border: solid #fff; border-width: 0 0 2px 2px; transform: rotate(-45deg) }
+.choices label::before { content: ""; position: absolute; z-index: -1; inset-block-start: 0; inset-inline-end: 0; inline-size: 55%; aspect-ratio: 1 }
+.choices img { filter: drop-shadow(0 4px 4px #32165714) }
+.chrome { --tile: #d6c1ff }
+.chrome::before { background: repeating-radial-gradient(circle at 78% 17%,transparent 0 12%,#784acb55 12.5% 17.5%, transparent 18% 21%); mask-image: radial-gradient(circle at 78% 17%,black 0 60%,transparent 61%) }
+.brave { --tile: #ff9874 }
+.brave::before { background: repeating-linear-gradient(135deg,#e35a39 0 10%, transparent 10.5% 17%); mask-image: radial-gradient(ellipse at 100% 0,black 0 60%, transparent 60.5%); opacity: .48 }
+.opera { --tile: #ffcd4b }
+.opera::before { background: conic-gradient(#dc8a10 25%,transparent 25% 50%,#dc8a10 50% 75%,transparent 75%) top right / 52% 52%; opacity: .27; mask-image: linear-gradient(225deg,#000 40%,transparent 78%) }
+.edge { --tile: #9ec8ff }
+.edge::before { background: radial-gradient(circle at 50% 0,#508eea 50%, transparent 51%) 0 6% / 50% 50%,radial-gradient(circle at 0 50%,#508eea 50%, transparent 51%) 0 0 / 50% 50%; opacity: .39; mask-image:linear-gradient(225deg,#000 48%,transparent 80%) }
+.actions { justify-content: center; gap: 13px; margin-block: 34px 15px }
+.actions .pill { min-block-size: 57px; padding-inline: 28px; font-size: 16px }
+.primary { min-inline-size: 248px; background: var(--violet); box-shadow: 0 5px 12px #593ac221 }
+.primary[aria-busy="true"] { opacity: .75; cursor: progress }
+.guide-link { background: transparent; color: var(--ink); border: 1.5px solid #ccc9ce }
+.guide-link:not(:disabled):hover { background: #f1eaff; border-color: var(--violet) }
+.meta, .access, .fineprint, .mobile-hint { font-size: 13px; color: var(--subtle) }
+.meta { display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600 }
+.access { margin-block-start: 4px }
+.mobile-hint { display: none }
+#download-error { margin-block-start: 12px; color: #a0291d }
+.features, .faq { text-align: center; padding-block: 88px; border-block-start: 1px solid var(--faint) }
+h2 { font-size: clamp(37px,4.25vw,62px); font-weight: 730; letter-spacing: -.065em; line-height: 1.1 }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 44px auto 16px; text-align: start; max-inline-size: 1000px }
+.feature-grid article { border-radius: 30px; padding: clamp(24px,3.2vw,46px); position: relative; overflow: hidden; isolation: isolate }
+.feature-grid article::before { content: ''; position: absolute; inset-inline-end: -80px; inset-block-start: -80px; width: 220px; height: 220px; border-radius: 50%; background: repeating-radial-gradient(circle,currentColor 0 8px,transparent 9px 23px); opacity: .08; z-index: -1 }
+.feature-grid .clicks::before { background: conic-gradient(currentColor 25%,transparent 0 50%,currentColor 0 75%,transparent 0) 0 0 / 66px 66px }
+.feature-grid .alerts::before { background: repeating-linear-gradient(135deg,currentColor 0 16px, transparent 16px 29px) }
+.feature-grid h3 { font-size: clamp(25px,2.3vw,34px); line-height: 1.15; letter-spacing: -.05em; font-weight: 680 }
+.feature-grid p { max-width: 350px; margin-block-start: 12px; letter-spacing: -.018em }
+.feature-grid .opens, .feature-grid .clicks { min-block-size: 335px; padding-block-end: 155px }
+.opens { background: #d6c1fe }
+.clicks { background: #ffcb40 }
+.alerts { grid-column: 1 / -1; display: flex; gap: 30px; align-items: center; justify-content: space-between; background: #6241d6; color: white }
+.example { background: white; color: #201c2b; box-shadow: 0 12px 35px #28134721; border-radius: 17px; font-size: 14px; letter-spacing: -.012em }
+.inbox, .url-example { position: absolute; inset-inline: 8% }
+.inbox { inset-block-end: -15px; padding: 12px 20px 22px }
+.inbox > div, .url-example, .url-example span, .notice { display: flex; align-items: center; gap: 12px }
+.inbox > div { font-weight: 650; min-block-size: 40px }
+.inbox > div + div { border-block-start: 1px solid var(--faint); font-size: 13px }
+.inbox span:nth-child(2) { font-weight: 400; color: var(--subtle); margin-inline-start: 10px }
+.inbox .icon { margin-inline-start: auto; color: #158348; stroke-width: 2.5 }
+.inbox > div:last-child .icon { color: #73737b }
+.person { display: grid; place-items: center; background: #c3e6ff; border-radius: 50%; font-size: 10px; width: 26px; height: 26px }
+.inbox > div:last-child .person { background: #ffcdaf }
+.url-example { inset-block-end: 46px; justify-content: space-between; padding: 24px 22px; transform: rotate(-4deg) }
+.url-example span { color: #5233bc; font-size: 16px; font-weight: 650; text-decoration: underline; text-underline-offset: 3px }
+.url-example strong { padding: 5px 10px; background: #e9e0ff; border-radius: 50px; white-space: nowrap; font-size: 12px }
+.pointer { width: 40px; position: absolute; inset-block-end: -7px; inset-inline-start: 36%; transform: rotate(3deg) }
+.notice { padding: 22px; flex: 0 1 365px; gap: 14px; transform: rotate(3deg) }
+.notice small { margin-inline-start: auto; align-self: start }
+.faq { max-inline-size: 810px }
+.faq h2 { margin-block-end: 40px }
+.faq details { text-align: start; border-block-end: 1px solid #dad8d9; padding-block: 22px }
+.faq summary { display: flex; gap: 18px; align-items: center; justify-content: space-between; cursor: pointer; letter-spacing: -.025em; font-size: 19px; font-weight: 630; list-style: none }
+.faq summary::-webkit-details-marker { display: none }
+.faq summary::after { content: "+"; font-size: 28px; font-weight: 400; line-height: 1 }
+.faq [open] summary::after { content: "−" }
+.faq p { color: var(--subtle); margin-block-start: 12px; padding-inline-end: 32px; line-height: 1.65 }
+.faq button { color: var(--violet); font-weight: 650 }
+footer { gap: 28px; border-block-start: 1px solid var(--faint); padding-block: 36px; flex-wrap: wrap; font-size: 14px; font-weight: 550 }
+footer .logo { margin-inline-end: auto; font-size: 20px }
+@media (max-height: 810px) and (min-width: 800px) {
+  .topbar { padding-block: 18px }
+  .intro { padding-block: 28px 52px }
+  h1 { font-size: clamp(51px, 5.7vw, 76px); margin-block: 18px 22px }
+  .download { margin-block-start: 32px }
+  .choices label { min-block-size: 133px; padding-block: 16px }
+  .choices i { inset-block-end: 21px }
+  .actions { margin-block: 28px 12px }
+}
+@media (max-width: 950px) {
+  .choices label { padding: 15px; font-size: 19px; min-block-size: 127px }
+  .choices i { inset-inline-end: 14px; inset-block-end: 19px; width: 20px; height: 20px }
+  .choices :checked ~ i::after { inset-inline-start: 3px; inset-block-start: 3px }
+  .inbox, .url-example { inset-inline: 5% }
+  .url-example { padding-inline: 12px }
+  .alerts { flex-direction: column; align-items: start }
+  .alerts p { max-width: 100% }
+  .notice { flex: auto; margin-inline: auto; width: min(100%,375px) }
+}
+@media (max-width: 760px) {
+  .topbar { display: flex; justify-content: space-between; padding-block: 20px }
+  .topbar nav { display: none }
+  .top-cta { min-block-size: 39px; padding-inline: 15px; font-size: 13px; gap: 7px }
+  .logo { font-size: 19px; gap: 6px }
+  .logo img { width: 32px; height: 32px }
+  .intro { padding-block: 35px 58px }
+  .gmail-label { font-size: 12px; padding: 5px 10px; gap: 6px }
+  h1 { font-size: clamp(34px,8.9vw,57px); margin-block: 23px 22px; line-height: 1.04 }
+  .subtitle { font-size: 16px; max-width: 430px }
+  .sticker { inline-size: min(15vw,88px); inset-block-start: -23px }
+  .letter { inset-inline-start: 6% }
+  .bell { inset-inline-end: 6% }
+  .download { margin-block-start: 31px; max-inline-size: 465px }
+  legend { font-size: 17px; margin-block-end: 18px }
+  .choices { grid-template-columns: 1fr 1fr; gap: 12px }
+  .choices label { min-block-size: 105px; padding: 12px 16px; border-radius: 18px; font-size: 18px }
+  .choices img { width: 40px; height: 40px }
+  .choices i { inset-block-end: 15px }
+  .mobile-hint { display: block; margin-block-start: 18px }
+  .actions { flex-direction: column; gap: 10px; margin-block: 16px }
+  .actions .pill { width: 100%; min-block-size: 50px }
+  .features, .faq { padding-block: 56px }
+  .feature-grid { grid-template-columns: 1fr; gap: 14px; margin-block-start: 30px }
+  .feature-grid article { border-radius: 22px }
+  .feature-grid .opens, .feature-grid .clicks { min-block-size: 280px }
+  .faq summary { font-size: 17px }
+  .faq h2 { margin-block-end: 20px }
+  footer { gap: 16px; font-size: 13px }
+  footer .logo { width: 100% }
+}
+@media (max-width: 485px) {
+  .wide { display: none }
+  .subtitle { max-inline-size: 340px; text-wrap: balance }
+  .feature-grid .example { font-size: 12px; padding-inline: 12px }
+  .inbox > div, .inbox > div + div { font-size: 12px; gap: 6px }
+  .inbox span:nth-child(2) { margin-inline-start: 0 }
+  .url-example span { font-size: 13px; gap: 6px }
+}
+@media (max-width: 365px) {
+  .logo { font-size: 17px }
+  .top-cta { padding-inline: 11px; font-size: 12px }
+  .choices label { font-size: 16px; padding-inline: 12px }
+  .choices i { inset-inline-end: 10px }
+  footer { gap: 11px; font-size: 12px }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  *, *::before, *::after { transition: none !important; animation: none !important }
+}

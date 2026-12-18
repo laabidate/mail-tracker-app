@@ -1,0 +1,20 @@
+.topbar { display: flex; justify-content: space-between }
+.legal { max-inline-size: 800px; line-height: 1.72; padding-block: 60px 90px; overflow-wrap: anywhere }
+.legal h1 { font-size: clamp(36px,6vw,72px); margin-block: 12px 18px; letter-spacing: -.055em }
+.legal h2 { font-size: clamp(23px,4vw,30px); letter-spacing: -.04em; margin-block: 44px 14px }
+.legal .badge, .legal a { color: var(--violet); font-weight: 680 }
+.legal a { text-decoration: underline; text-underline-offset: 3px }
+.legal p, .legal li, .updated-date { color: #454250 }
+.legal p + p, .legal li + li { margin-block-start: 12px }
+.legal ul { padding-inline-start: 22px }
+.updated-date { font-size: 14px }
+.guarantee-box, .notice-box, .warning-box, .prohibited-box { margin-block: 24px; padding: clamp(18px,4vw,32px); border-radius: 22px; background: #eee7ff }
+.warning-box { background: #ffefbc }
+.prohibited-box { background: #ffebde }
+.guarantee-title, .notice-title { font-weight: 700; margin-block-end: 12px }
+.guarantee-title svg { vertical-align: middle; margin-inline-end: 6px }
+.data-table-wrapper { overflow-x: auto; margin-block: 20px; border-radius: 14px; border: 1px solid var(--faint) }
+.legal table { min-inline-size: 620px; border-collapse: collapse; font-size: 14px }
+.legal th { text-align: start; background: #eee7ff }
+.legal th, .legal td { padding: 14px; vertical-align: top; border-block-end: 1px solid var(--faint) }
+@media (max-width: 760px) { .legal { padding-block: 24px 46px } }

@@ -1,0 +1,181 @@
+#guide {
+  inline-size: min(940px, 94vw);
+  max-inline-size: none;
+  max-block-size: 94dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 28px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 28px 100px #0a04194d;
+}
+#guide::backdrop { background: #13111c87; backdrop-filter: blur(5px) }
+#guide[open] { animation: enter .23s ease-out }
+@keyframes enter { from { opacity: 0; transform: translateY(10px) scale(.985) } }
+.guide-shell { display: flex; flex-direction: column; max-block-size: 94dvh }
+.guide-header, .guide-footer, .browser-select, #close-guide, .copy-row, .copy-row button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.guide-header, .guide-footer { padding: 22px 28px }
+.guide-header strong { font-size: 21px; letter-spacing: -.05em }
+.browser-select { margin-inline-start: auto; position: relative }
+.browser-select img { position: absolute; inset-inline-start: 12px; pointer-events: none }
+#guide-browser { border: 1px solid #d7d5d9; border-radius: 28px; font-weight: 650; font-size: 14px; padding-inline: 40px 11px; height: 42px }
+#close-guide { width: 42px; height: 42px; border-radius: 50%; background: #eeecf2; justify-content: center }
+#close-guide:hover { background: #e2dcf5 }
+#guide-body { overflow-y: auto; overscroll-behavior: contain; padding-inline: 28px }
+.progress { display: flex; gap: 5px; margin-block-end: 24px }
+.progress span { flex: 1; border-radius: 99px; height: 4px; background: #e5e2ed }
+.progress .filled { background: var(--violet) }
+.guide-main { display: grid; grid-template-columns: 1.13fr 1fr; gap: clamp(24px,3.4vw,44px); align-items: center }
+.step-copy { padding-block: 8px; padding-inline-end: 8px }
+#counter { color: var(--violet); font-weight: 700; font-size: 14px; margin-block-end: 12px }
+#step-title { font-size: clamp(26px, 3.1vw, 36px); letter-spacing: -.045em; text-wrap: balance }
+#step-text { font-size: 17px; margin-block-start: 15px; color: #4f4c56; line-height: 1.55 }
+#step-text strong { color: var(--ink); font-weight: 650 }
+#step-extra { color: var(--subtle); font-size: 14px }
+#step-extra:not(:empty) { margin-block-start: 16px }
+.copy-row { background: #eee9ff; padding: 9px 12px; border-radius: 12px; flex-wrap: wrap; justify-content: space-between; gap: 4px }
+.copy-row button, .text-action { color: #5130b1; gap: 5px; font-weight: 700 }
+.copy-row button { min-height: 36px }
+.copy-row .icon { width: 16px }
+.copy-row code { user-select: all; font-size: 13px; color: var(--ink) }
+.text-action { display: inline-block; text-decoration: underline; text-underline-offset: 4px; padding-block: 7px; font-size: 15px }
+.download-note, #step-extra [role="alert"] { font-size: 14px; font-weight: 600; margin-block-start: 10px; color: var(--violet) }
+#step-extra [role="alert"] { color: #a0291d }
+.guide-footer { justify-content: space-between; padding-block: 24px }
+.guide-footer .pill { min-block-size: 46px; font-size: 15px; padding-inline: 20px }
+#back { color: var(--ink); background: #efedf3 }
+#back:not(:disabled):hover { background: #e5def6 }
+#back svg { transform: rotate(180deg) }
+#restart { font-size: 14px; color: var(--subtle); text-decoration: underline; text-underline-offset: 4px }
+#next { background: var(--violet) }
+#next:hover { background: #4b2daa }
+
+/* All simulated controls stay inside the noninteractive illustration. */
+#visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-block-size: 375px;
+  border-radius: 22px;
+  padding: 30px 6% 48px;
+  background: radial-gradient(#25105620 1.3px,transparent 1.4px) 0 0 / 17px 17px, var(--tile);
+  pointer-events: none;
+  overflow: hidden;
+}
+#visual > small { position: absolute; inset-block-end: 13px; border-radius: 30px; background: #ffffffd6; color: #312b41; padding: 4px 12px; font-size: 12px; font-weight: 600 }
+.frame {
+  position: relative;
+  width: min(100%,380px);
+  font: 14px/1.4 "Segoe UI",Arial,sans-serif;
+  color: #282932;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px #28134c20,0 2px 5px #28134c12;
+  animation: enter .22s ease-out;
+}
+.shot { width: 100%; height: auto; display: block; border-radius: inherit }
+.cursor { position: absolute; display: block; inset-inline-start: var(--x); inset-block-start: var(--y); width: 34px; height: 38px; z-index: 1 }
+.cursor::before, .cursor::after {
+  content: ""; position: absolute; border-radius: 100%; transform: translate(-50%,-50%);
+  width: 35px; height: 35px; background: #fecb3c4d; border: 3px solid #6a38e6; box-shadow: 0 0 0 2px white;
+}
+.cursor::after { width: 44px; height: 44px; opacity: 0; animation: radiate 2.6s ease-out infinite }
+.cursor svg { position: relative; filter: drop-shadow(1px 2px 1px #0a04214d); animation: point 2.6s ease-out infinite; transform-origin: 0 0 }
+@keyframes point {
+  0%,100% { transform: translate(12px,14px) }
+  32%,75% { transform: translate(0,0) }
+  41% { transform: scale(.8) }
+}
+@keyframes radiate {
+  0%,37% { opacity: 0; transform: translate(-50%,-50%) scale(.55) }
+  41% { opacity: .95 }
+  72%,100% { opacity: 0; transform: translate(-50%,-50%) scale(1.4) }
+}
+.scene { border-radius: inherit; overflow: hidden; padding: 18px; background: white }
+.line { display: flex; align-items: center; gap: 10px; min-block-size: 39px; overflow-wrap: anywhere }
+.line.end { justify-content: end }
+.line .icon { color: #46516a }
+.files > b { display: block; margin-block-end: 12px }
+.files .line { font-size: 13px }
+.files .line svg, .files .zip { flex-shrink: 0 }
+.zip { font-size: 10px; font-weight: 750; color: #744808; display: grid; place-items: center; width: 27px; height: 26px; background: #ffd56e; border-radius: 4px }
+.file-menu { background: #fbfbfd; border: 1px solid #dcdee5; padding: 10px 20px; margin: 2px auto 13px; border-radius: 8px; width: 65%; box-shadow: 0 4px 10px #23243317 }
+.chosen { background: #dceeff; padding-inline: 6px; border-radius: 4px }
+.nested { padding-inline-start: 24px; color: #4d5661 }
+.sim-button { border: 1px solid #3178be; padding: 5px 17px; font-weight: 500; border-radius: 5px }
+.new-tab, .tools { background: #eceef5; padding: 10px 10px 18px }
+.new-tab .line { gap: 9px; padding: 7px 14px; border-radius: 9px 9px 0 0; background: white; inline-size: 74% }
+.new-tab .line b, .compose .line span { margin-inline-start: auto }
+.address { display: flex; align-items: center; gap: 10px; background: white; padding: 12px }
+.address strong { border: 2px solid #498aff; font-weight: 500; padding: 7px 10px; flex: 1; border-radius: 25px; overflow-wrap: anywhere }
+.opera-ui .line { justify-content: end; min-height: 60px }
+.opera-ui .line:first-child { float: inline-start }
+.opera-ui .line:nth-child(3) { justify-content: center; border-block-start: 1px solid #e6e5e8 }
+.opera-ui .line:nth-child(2) { font-size: 12px; justify-content: end }
+.switch { width: 36px; height: 20px; border-radius: 20px; padding: 3px; background: #a6abb3 }
+.switch::after { content: ""; display: block; width: 14px; height: 14px; background: white; border-radius: 50% }
+.switch.on { background: #316eee }
+.switch.on::after { margin-inline-start: auto }
+.tools { padding-inline: 6% }
+.tools .end { gap: 25px; font-size: 21px; padding-inline-end: 8px }
+.tools .menu { background: white; border-radius: 10px; box-shadow: 0 4px 10px #1f1d2b15; padding: 15px }
+.tools .menu .line { margin-block-start: 10px; gap: 14px }
+.tool { display: flex; margin-inline-start: auto; align-items: center; justify-content: center; border-radius: 50%; width: 32px; height: 32px; background: #f1f3f9 }
+.compose { padding: 0 14px 5px }
+.compose .line { border-block-end: 1px solid #ececec; font-size: 13px }
+.compose .line:first-child { padding-inline: 14px; margin-inline: -14px; background: #f2f6fc }
+.compose .line:last-child { margin-block-start: 30px; min-height: 55px; border: 0 }
+.send,.tracked { border-radius: 24px; color: white; background: #0b57d0; padding: 10px 18px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px }
+.tracked { color: #146c2e; background: #e6f4ea; border: 1px solid #a8dab5; padding: 8px 12px }
+.results { background: #f6f8fc }
+.results .line { margin-block-end: 10px; font-size: 17px }
+.result { display: grid; grid-template-columns: 1fr auto; background: white; border-radius: 14px; padding: 16px; gap: 6px; margin-block-start: 10px }
+.result span { border-radius: 30px; padding: 3px 8px; background: #fef7e0; color: #875008; font-size: 12px }
+.scene:has(.cursor) { overflow: visible }
+.scene:has(.cursor) .line:first-child { border-start-start-radius: inherit; border-start-end-radius: inherit }
+.scene .target { position: relative }
+.target .cursor { inset-inline-start: 50%; inset-block-start: 50% }
+.address .target .cursor, .file-menu .cursor { inset-inline-start: 72% }
+.tracked .cursor { inset-inline-start: 77% }
+@media (max-width: 760px) {
+  #guide { width: min(500px,95vw); border-radius: 22px }
+  .guide-header, .guide-footer { padding: 15px 17px; gap: 6px }
+  .guide-header strong { font-size: 17px }
+  #guide-body { padding-inline: 17px }
+  .progress { margin-block-end: 14px }
+  .guide-main { display: flex; flex-direction: column; align-items: stretch; gap: 12px }
+  #visual { min-block-size: 232px; padding-block: 18px 48px; border-radius: 16px }
+  .step-copy { padding: 0 }
+  #step-title { font-size: 25px }
+  #step-text { font-size: 16px; margin-block-start: 8px }
+  #step-extra { margin-block-start: 10px }
+  #counter { margin-block-end: 4px; font-size: 13px }
+  .guide-footer .pill { min-block-size: 44px; padding-inline: 16px }
+  #restart { font-size: 13px }
+}
+@media (max-width: 440px), (min-width: 761px) and (max-width: 895px) {
+  .frame { font-size: 12px }
+  .files .line, .compose .line { font-size: 11px }
+  .scene { padding-inline: 10px }
+  .line, .tools .menu .line, .address { gap: 5px }
+  .menu .line { font-size: 12px }
+  .tools .menu, .address { padding: 8px }
+  .send, .tracked { padding-inline: 10px }
+  .cursor { width: 27px }
+  .cursor::before { width: 28px; height: 28px }
+  .opera-ui .line:nth-child(2) { font-size: 11px }
+  .opera-ui .line:first-child { gap: 3px }
+}
+@media (max-width: 359px) {
+  #guide-body, .guide-header, .guide-footer { padding-inline: 12px }
+  .guide-footer .pill { padding-inline: 9px; gap: 4px }
+  .guide-header strong { font-size: 15px }
+  .browser-select img { display: none }
+  #guide-browser { padding-inline: 10px }
+  .opera-ui .line:first-child strong { display: none }
+  .tracked, .send { padding-inline: 8px; gap: 3px }
+  .result { padding-inline: 8px }
+}

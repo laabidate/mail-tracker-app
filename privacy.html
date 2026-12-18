@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffefa">
+  <title>Privacy Policy · Mail Tracker</title>
+  <link rel="icon" href="brand/mail-tracker-icon.svg">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="logo" href="index.html"><img src="brand/mail-tracker-icon.svg" width="38" height="38" alt="">Mail Tracker</a>
+    <a class="pill top-cta" href="index.html">Back to home</a>
+  </header>
+  <main class="wrap legal">
+    <div class="policy-header">
+    <span class="badge">Mail Tracker · Pulsemail</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated-date">Last updated &amp; effective: November 11, 2026</p>
+  </div>
+
+  <div class="guarantee-box">
+    <div class="guarantee-title">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Strict Privacy Guarantee: We Never Read Email Bodies
+    </div>
+    <p class="guarantee-body">
+      <strong>Pulsemail / OmniTrack strictly does not read, process, store, or transmit the body content of your emails or your email attachments.</strong>
+      Our extension interacts with Gmail only to append invisible tracking identifiers upon sending and to surface status signals in your inbox.
+    </p>
+  </div>
+
+  <section class="section-block">
+    <h2>1. Overview and Core Purpose</h2>
+    <p>
+      Pulsemail (also known as OmniTrack) is a browser extension and dashboard designed to provide real-time open and click tracking analytics for outgoing emails sent via Gmail. We are committed to transparency, data minimization, and user privacy in strict accordance with the Google Chrome Web Store Developer Program Policies and User Data FAQ.
+    </p>
+  </section>
+
+  <section class="section-block">
+    <h2>2. Data We Process and Collect</h2>
+    <p>We adhere strictly to the principle of data minimization. We only collect the minimal technical metadata required to correlate tracking signals:</p>
+
+    <div class="data-table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Specific Data Items</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Recipient Metadata</strong></td>
+            <td>Recipient email addresses (To, Cc, Bcc)</td>
+            <td>To attribute open signals and click events to specific individual recipients in group or single emails.</td>
+          </tr>
+          <tr>
+            <td><strong>Message Metadata</strong></td>
+            <td>Subject line, Sent timestamp</td>
+            <td>To display and organize your tracked emails list in your personal dashboard.</td>
+          </tr>
+          <tr>
+            <td><strong>Event Activity Signals</strong></td>
+            <td>Open timestamp, click timestamp, target link URL</td>
+            <td>To notify you when an email is opened or a link/PDF is clicked.</td>
+          </tr>
+          <tr>
+            <td><strong>Device &amp; Browser Category</strong></td>
+            <td>Parsed OS name (e.g. Windows, macOS, iOS, Android) &amp; Browser name (e.g. Chrome, Safari)</td>
+            <td>Parsed strictly from the standard HTTP User-Agent header when the tracking pixel/link is requested. We <strong>never</strong> perform browser fingerprinting.</td>
+          </tr>
+          <tr>
+            <td><strong>Account Credentials</strong></td>
+            <td>Your account email and encrypted login token</td>
+            <td>To authenticate you and restrict database access to your own personal tracking events.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <h2>3. What We Never Access or Collect</h2>
+    <p>To preserve your privacy and your recipients’ confidentiality, Pulsemail guarantees that it will <strong>NEVER</strong>:</p>
+    <ul>
+      <li><strong>Read, inspect, or store your email body text or HTML content.</strong></li>
+      <li><strong>Access your incoming emails or read emails sent to you by other people.</strong></li>
+      <li><strong>Collect or inspect attached documents or files.</strong> (When tracking a PDF link, we only log that the link destination was opened).</li>
+      <li><strong>Access your Google account password, Google Drive, Contacts, or Calendar.</strong></li>
+      <li><strong>Sell, rent, monetize, or trade any user or recipient data to third parties, advertising brokers, or data aggregators.</strong></li>
+    </ul>
+  </section>
+
+  <section class="section-block">
+    <h2>4. How the Tracking Technology Works</h2>
+    <p>
+      <strong>Open Tracking:</strong> When an outgoing email has tracking enabled, an invisible, transparent 1×1 pixel image is embedded in the email footer. When the recipient’s mail client fetches the image, our secure endpoint records the timestamp and User-Agent category. Note: Automated email security scanners or image prefetching proxies (like Google Image Proxy) may trigger open signals; these are classified in your dashboard with confidence indicators.
+    </p>
+    <p>
+      <strong>Link &amp; PDF Click Tracking:</strong> When link tracking is enabled, URLs inside your email are wrapped in a secure tracking redirect. When clicked, the redirect immediately logs the timestamp and redirects the recipient seamlessly to their destination.
+    </p>
+  </section>
+
+  <section class="section-block">
+    <h2>5. Data Security and Storage</h2>
+    <p>
+      All data is transmitted via encrypted HTTPS / TLS 1.3 connections. Data at rest is stored in enterprise-grade PostgreSQL with Row-Level Security (RLS) policies. Each user’s tracked emails and activity events are cryptographically isolated so that only the authenticated sender can access them.
+    </p>
+  </section>
+
+  <section class="section-block">
+    <h2>6. User Control and Right to Deletion</h2>
+    <p>
+      You remain in full control of your data at all times:
+    </p>
+    <ul>
+      <li><strong>Toggle Tracking:</strong> You can enable or disable tracking per email directly from the compose window pill, or set your default preference in Settings.</li>
+      <li><strong>Delete Specific Emails:</strong> You can delete any individual tracked email record from your dashboard.</li>
+      <li><strong>Complete Account &amp; Data Purge:</strong> In the dashboard Settings under "Danger Zone", you can click <em>"Delete all tracked data"</em> to permanently wipe all your tracked messages, open events, and click records from the database immediately.</li>
+    </ul>
+  </section>
+
+  <section class="section-block">
+    <h2>7. Google API &amp; Chrome Web Store Compliance</h2>
+    <p>
+      Pulsemail complies with the Google API Services User Data Policy, including the Limited Use requirements. Our use and transfer to any other app of information received from Google APIs adheres to Google’s policies.
+    </p>
+  </section>
+
+  <section class="section-block">
+    <h2>8. Contact &amp; Questions</h2>
+    <p>
+      If you have questions, feedback, or data privacy requests regarding this Privacy Policy, please open an issue on our GitHub repository or contact our team through your registered account dashboard.
+    </p>
+  </section>
+  </main>
+  <footer class="wrap">
+    <a class="logo" href="index.html"><img src="brand/mail-tracker-icon.svg" width="32" height="32" alt="">Mail Tracker</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+    <a href="index.html#download">Get extension</a>
+  </footer>
+</body>
+</html>
