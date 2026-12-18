@@ -1,12 +1,12 @@
 {
-  "version": "0.3.15",
-  "latest_version": "0.3.15",
+  "version": "0.3.18",
+  "latest_version": "0.3.18",
   "release_date": "2026-12-18",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.3.15.zip",
-  "sha256": "b6b70cf21e73c983ad9bdbc3d8f81e5bcc830509870a24edb086ebd7348b46b0",
-  "changelog": "Google account photos, notification sound choices and volume, synchronized unread counts, responsive layouts and in-app update announcements.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.3.15.zip",
-  "firefox_sha256": "8d870f1ca52793d51e89ab4739b8dec1393de5365c73decc91d60f8f3c37d9b1",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.3.15.zip",
-  "safari_sha256": "607b3489079e5135b4420ace4e850c705c3e619529569503a3377e025f6162da"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.3.18.zip",
+  "sha256": "a1bb31642cc37e5fd3e2d150fc066ffa17e2d8946146d82b419e469564170af4",
+  "changelog": "Recipient photos now sync with the Gmail tracking card, popup and activity feed. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.3.18.zip",
+  "firefox_sha256": "8ee7206e9ae55ffb276e4327b1da191ea9cadf8018e964cff68efce111c7b8db",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.3.18.zip",
+  "safari_sha256": "d46c2414ab0dc167cb14af96585708fc1165a66f194b15cb93835cc4fbca5abd"
 }
