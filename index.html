@@ -75,7 +75,7 @@
         </fieldset>
         <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
         <div class="actions">
-          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.3.18.zip" download>
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.4.1.zip" download>
             <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
             <span id="download-text" aria-live="polite">Download for Chrome</span>
           </a>
@@ -84,8 +84,8 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><span id="version">v0.3.18</span> <b>·</b> ZIP <b>·</b> Manual install</p>
-        <p class="access">Sign in to the extension with an email your administrator has approved.</p>
+        <p class="meta"><span id="version">v0.4.1</span> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="access">For existing accounts. New access requests are temporarily unavailable.</p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
       </div>
@@ -121,7 +121,7 @@
           </div>
         </article>
       </div>
-      <p class="fineprint">Illustrative activity. Image caching and automatic previews can affect open signals.</p>
+      <p class="fineprint">Strict mode counts an opt-in receipt from the recipient’s extension or a reply quoting the tracked message. A message may be read without confirmation.</p>
     </section>
 
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
@@ -129,14 +129,15 @@
       <details><summary>Why do I need to install the extension manually?</summary>
         <p>Mail Tracker is distributed as a ZIP outside browser stores. Extract it to a permanent folder, then load that folder from your desktop browser’s extensions page. Only load files you trust. <button class="as-link" data-guide>Open the visual guide</button></p>
       </details>
-      <details><summary>Which email should I use to sign in?</summary>
-        <p>Use the email your administrator has already enabled in the Mail Tracker dashboard. Sign in from the extension icon on the computer and browser profile you plan to keep using. Switching profiles or devices can temporarily block access.</p>
+      <details><summary>How do I update and keep my account?</summary>
+        <p>Keep your current browser profile and extension folder. Extract the ZIP, copy its contents into the original folder, then select <strong>Reload</strong> on the browser’s extensions page. Refresh Gmail. Avoid uninstalling the extension, which can remove your local settings and templates.</p>
+        <p>New access requests are temporarily unavailable. If you need access or a different browser, contact your administrator before installing.</p>
       </details>
       <details><summary>How do I know if tracking is working?</summary>
         <p>Reload Gmail after signing in. Compose a message and check that the control beside Send says <strong>Tracked</strong>. After sending, look for the subject under <strong>Last 3 emails</strong> in Mail Tracker. You can check this before the recipient opens the email.</p>
       </details>
       <details><summary>Does an open mean someone read my email?</summary>
-        <p>An open is a signal that a tracking image loaded. Image blocking, privacy tools and caching can hide opens or trigger them automatically. A signal cannot prove who read a message.</p>
+        <p>Strict mode counts one confirmation per recipient. A recipient using Mail Tracker can opt in to share receipts in Settings under Focus &amp; privacy. A reply quoting the tracked message can also confirm interaction when you view the conversation. A confirmation cannot prove someone read every word. Image requests and clicks alone do not count.</p>
       </details>
       <details><summary>What if I can’t find Load unpacked?</summary>
         <p>Enable Developer mode on the extensions page for your browser. In Edge, expand the side menu if it is hidden. If your organization manages your browser, it may restrict manual installation. Check with your IT team.</p>

@@ -126,9 +126,9 @@
       },
       {
         title: "Sign in to Mail Tracker",
-        text: "Click the Mail Tracker icon. Enter the email approved by your administrator and select <strong>Send Access Code</strong>. Enter the code from your inbox and select <strong>Confirm &amp; Enter</strong>. If the popup closed, use <strong>I already have a code</strong>. Use the same computer and browser profile. Switching can lock access for 24 hours.",
-        picture: '<img class="shot" src="guide/sign-in.png" alt="">', point: [56,87], screenshot: true,
-        tip: "If your email isn’t active, wait for your administrator to enable it in the extension dashboard. Then try signing in again.",
+        text: "Open Mail Tracker in your current browser profile. If you’re already signed in, continue to Gmail. New access requests are temporarily unavailable. Contact your administrator if you need access.",
+        picture: '<img class="shot" src="guide/sign-in.png" alt="">', point: [56,66], screenshot: true,
+        tip: "One email works in one browser profile. Contact your administrator before changing browsers, switching computers or reinstalling.",
       },
       {
         title: "Send a tracked email",
@@ -138,8 +138,8 @@
       },
       {
         title: "Check your first send",
-        text: "Open Mail Tracker again. Look for your subject under <strong>Last 3 emails</strong>. If it appears, tracking is set up. <strong>Unopened</strong> simply means no open has been detected yet.",
-        picture: '<div class="scene results"><div class="line">' + logo + '<strong>Mail Tracker</strong></div><b>Last 3 emails</b><div class="result"><strong>Project brief</strong><span>Unopened</span><small>alex@example.com</small></div></div>',
+        text: "Open Mail Tracker again. Look for your subject under <strong>Last 3 emails</strong>. <strong>Sent</strong> means no receipt or matching reply has confirmed an open yet.",
+        picture: '<div class="scene results"><div class="line">' + logo + '<strong>Mail Tracker</strong></div><b>Last 3 emails</b><div class="result"><strong>Project brief</strong><span>Sent</span><small>alex@example.com</small></div></div>',
         point: [47,69],
         tip: "If a message is queued, select Retry sync. You don’t need to send the email again.",
       },

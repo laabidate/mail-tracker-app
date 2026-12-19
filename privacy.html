@@ -74,9 +74,14 @@
             <td>Parsed strictly from the standard HTTP User-Agent header when the tracking pixel/link is requested. We <strong>never</strong> perform browser fingerprinting.</td>
           </tr>
           <tr>
+            <td><strong>Local personalization</strong></td>
+            <td>Templates, signature designs, Google portrait URLs and optional backup photos</td>
+            <td>Stored in this browser by account. Google images load from Google when available. Backup photos stay local. When you insert a template or signature, it becomes part of your Gmail draft.</td>
+          </tr>
+          <tr>
             <td><strong>Account Credentials</strong></td>
-            <td>Your account email and encrypted login token</td>
-            <td>To authenticate you and restrict database access to your own personal tracking events.</td>
+            <td>Contact email, access decision, session identifiers, a random installation ID and a hash of the public key for that browser</td>
+            <td>The administrator reviews requests. Supabase stores the browser binding and a short-lived keyed hash of the network address for rate limiting. Resend processes the contact email to send approval notices. The installation’s private key stays in the browser.</td>
           </tr>
         </tbody>
       </table>
@@ -98,7 +103,10 @@
   <section class="section-block">
     <h2>4. How the Tracking Technology Works</h2>
     <p>
-      <strong>Open Tracking:</strong> When an outgoing email has tracking enabled, an invisible, transparent 1×1 pixel image is embedded in the email footer. When the recipient’s mail client fetches the image, our secure endpoint records the timestamp and User-Agent category. Note: Automated email security scanners or image prefetching proxies (like Google Image Proxy) may trigger open signals; these are classified in your dashboard with confidence indicators.
+      <strong>Strict open tracking</strong> uses a small image to identify a tracked email. Image and link requests may be logged, but they do not count as confirmed opens in version 0.4.1. A matching quoted reply can confirm interaction with a message when the sender views the conversation. The timestamp reflects confirmation time. An email can be read without triggering a receipt.
+    </p>
+    <p>
+      <strong>Optional read receipts</strong> are off by default. If you enable them in Settings, viewing a tracked message in a focused Gmail tab shares your account email and the confirmation time with the sender. This requires an approved account matching an original recipient. Turn off the setting on this browser to stop future automatic receipts. No message text is collected.
     </p>
     <p>
       <strong>Link &amp; PDF Click Tracking:</strong> When link tracking is enabled, URLs inside your email are wrapped in a secure tracking redirect. When clicked, the redirect immediately logs the timestamp and redirects the recipient seamlessly to their destination.

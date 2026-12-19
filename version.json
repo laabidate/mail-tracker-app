@@ -1,12 +1,12 @@
 {
-  "version": "0.3.18",
-  "latest_version": "0.3.18",
-  "release_date": "2026-12-18",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.3.18.zip",
-  "sha256": "a1bb31642cc37e5fd3e2d150fc066ffa17e2d8946146d82b419e469564170af4",
-  "changelog": "Recipient photos now sync with the Gmail tracking card, popup and activity feed. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.3.18.zip",
-  "firefox_sha256": "8ee7206e9ae55ffb276e4327b1da191ea9cadf8018e964cff68efce111c7b8db",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.3.18.zip",
-  "safari_sha256": "d46c2414ab0dc167cb14af96585708fc1165a66f194b15cb93835cc4fbca5abd"
+  "version": "0.4.1",
+  "latest_version": "0.4.1",
+  "release_date": "2026-12-19",
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.4.1.zip",
+  "sha256": "ba1290e5e52fbcea0ef08d63ba9765aff0af8a192365d525b906c65c4b54c5ad",
+  "changelog": "Strict open tracking counts recipient receipts and matched replies. Sender views, image loads and link requests no longer count as opens. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.4.1.zip",
+  "firefox_sha256": "c1bc649d279aa74354338a70e253c729970c0169e846d32a2aa6c97015141098",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.4.1.zip",
+  "safari_sha256": "ad0f409549bb6c5c0f9938cc28fd0af56f2fa989de639fe1e667aed0ad88cd6e"
 }
