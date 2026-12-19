@@ -1,12 +1,12 @@
 {
-  "version": "0.4.1",
-  "latest_version": "0.4.1",
+  "version": "0.5.0",
+  "latest_version": "0.5.0",
   "release_date": "2026-12-19",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.4.1.zip",
-  "sha256": "ba1290e5e52fbcea0ef08d63ba9765aff0af8a192365d525b906c65c4b54c5ad",
-  "changelog": "Strict open tracking counts recipient receipts and matched replies. Sender views, image loads and link requests no longer count as opens. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.4.1.zip",
-  "firefox_sha256": "c1bc649d279aa74354338a70e253c729970c0169e846d32a2aa6c97015141098",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.4.1.zip",
-  "safari_sha256": "ad0f409549bb6c5c0f9938cc28fd0af56f2fa989de639fe1e667aed0ad88cd6e"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.5.0.zip",
+  "sha256": "9901155d94327fb2b6754fc410f98d840ace93200701ca32a3386a5ba76937e6",
+  "changelog": "Email studio adds visual layouts, drag-and-drop sections, custom logos and direct social links for signatures. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.5.0.zip",
+  "firefox_sha256": "7acc2b79b0a5d3c151b6df7531c6475e645fcbda44bf2754358a65d64bc40295",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.5.0.zip",
+  "safari_sha256": "426df5a10368ce3bbe89e715a2e6236d7824a89709cf7e0f2d92a69099160eed"
 }

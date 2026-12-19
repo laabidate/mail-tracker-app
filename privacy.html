@@ -103,13 +103,14 @@
   <section class="section-block">
     <h2>4. How the Tracking Technology Works</h2>
     <p>
-      <strong>Strict open tracking</strong> uses a small image to identify a tracked email. Image and link requests may be logged, but they do not count as confirmed opens in version 0.4.1. A matching quoted reply can confirm interaction with a message when the sender views the conversation. The timestamp reflects confirmation time. An email can be read without triggering a receipt.
+      <strong>Email studio.</strong> Templates, signatures and profile links stay in this browser until you insert them in Gmail. Google and MageCDN serve library images. External image hosts may receive network requests from previews and email readers. Uploading a logo to ImgBB sends a resized copy using your own key. The extension does not store that key. Anyone with the image link can view the logo. Removing it from a template does not delete the hosted file. Manage uploads in your ImgBB account.</p>
+        <p><strong>Strict open tracking</strong> uses a small image to identify a tracked email. Image and link requests may be logged, but they do not count as confirmed opens from version 0.4.1 onward. A matching quoted reply can confirm interaction with a message when the sender views the conversation. The timestamp reflects confirmation time. An email can be read without triggering a receipt.
     </p>
     <p>
       <strong>Optional read receipts</strong> are off by default. If you enable them in Settings, viewing a tracked message in a focused Gmail tab shares your account email and the confirmation time with the sender. This requires an approved account matching an original recipient. Turn off the setting on this browser to stop future automatic receipts. No message text is collected.
     </p>
     <p>
-      <strong>Link &amp; PDF Click Tracking:</strong> When link tracking is enabled, URLs inside your email are wrapped in a secure tracking redirect. When clicked, the redirect immediately logs the timestamp and redirects the recipient seamlessly to their destination.
+      <strong>Link &amp; PDF Click Tracking:</strong> When link tracking is enabled, eligible URLs outside signatures are wrapped in a secure tracking redirect. When clicked, the redirect immediately logs the timestamp and redirects the recipient seamlessly to their destination.
     </p>
   </section>
 
