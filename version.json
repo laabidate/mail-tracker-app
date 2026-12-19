@@ -1,12 +1,12 @@
 {
-  "version": "0.6.2",
-  "latest_version": "0.6.2",
+  "version": "0.7.0",
+  "latest_version": "0.7.0",
   "release_date": "2026-12-19",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.6.2.zip",
-  "sha256": "18e09f6a5de364b9a50907bdde1d5862f63c21278ce023587564948c45f783fc",
-  "changelog": "Create a template or signature directly from Email studio. Start with a blank design and keep your saved work and pinned templates. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.6.2.zip",
-  "firefox_sha256": "1867c2863793a1b5a46ab333226df824af3aec503308b83c5bae8318d4081ae7",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.6.2.zip",
-  "safari_sha256": "43218a880b9c07a97eae16a550f896c2a0d457eaad6a4388b21512bfd6492162"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.0.zip",
+  "sha256": "3eb1748861b17a5c0f418c5e6c794ad3704b48cac91d55f61c165bd7654660f9",
+  "changelog": "In Gmail, open tracking options and choose Request a read reply. Open the returned email with this extension within 30 days. Link requests no longer identify a recipient. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.0.zip",
+  "firefox_sha256": "47ef8ca54c82dd2dc6922f6e52e4a990bb4f21161010202110acacd19656eaac",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.0.zip",
+  "safari_sha256": "496c64f4b0daceb8745e21d827c14a3622f9f3a91e828a8f728ede8695e7d297"
 }
