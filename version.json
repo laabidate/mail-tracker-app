@@ -1,12 +1,12 @@
 {
-  "version": "0.6.0",
-  "latest_version": "0.6.0",
+  "version": "0.6.1",
+  "latest_version": "0.6.1",
   "release_date": "2026-12-19",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.6.0.zip",
-  "sha256": "bcfd9e7ea0be5bf82c43b1d2125765317806404f63c3ab6db62f9b98607950b9",
-  "changelog": "Explore six email designs and three signature styles. Save editable HTML and CSS per account, duplicate designs and copy direct logo links. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.6.0.zip",
-  "firefox_sha256": "ce0be4341e79ca7c1f87e4f1c275ca9101cd895dcae06c5abe67cc6d79a35fd4",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.6.0.zip",
-  "safari_sha256": "4e33911bae684ce0177bf12e0c3b0073c5e4fdef5937378628a74a9da6fbbd00"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.6.1.zip",
+  "sha256": "f04b5a13ae44d263b0b573fb463f278d357e6fec51269fe3c22817014e226b3d",
+  "changelog": "Preview email templates and signatures at phone width. Flexible layouts, logos, long links and custom HTML tables fit narrow Gmail reading panes. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.6.1.zip",
+  "firefox_sha256": "8b3ab05abae0bf557953f037a1914018a730098ee4bad6a4e3437fcf387a3ba3",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.6.1.zip",
+  "safari_sha256": "5752438da6fcdc74fd091dbfd7a374ea15f8cde79b2b23bde3431dab3c6451ff"
 }

@@ -5,6 +5,12 @@
   const groups = root.querySelectorAll("[data-group]");
   const list = root.querySelector("#design-list");
   const view = root.querySelector("#design-view");
+  const phone = root.querySelector("#phone-preview");
+  phone.addEventListener("click", () => {
+    const narrow = phone.getAttribute("aria-pressed") !== "true";
+    phone.setAttribute("aria-pressed", String(narrow));
+    view.classList.toggle("phone", narrow);
+  });
   const status = root.querySelector("#design-status");
   const fallback = root.querySelector("#manual-copy");
   const examples = {
