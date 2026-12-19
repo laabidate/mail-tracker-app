@@ -1,12 +1,12 @@
 {
-  "version": "0.6.1",
-  "latest_version": "0.6.1",
+  "version": "0.6.2",
+  "latest_version": "0.6.2",
   "release_date": "2026-12-19",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.6.1.zip",
-  "sha256": "f04b5a13ae44d263b0b573fb463f278d357e6fec51269fe3c22817014e226b3d",
-  "changelog": "Preview email templates and signatures at phone width. Flexible layouts, logos, long links and custom HTML tables fit narrow Gmail reading panes. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.6.1.zip",
-  "firefox_sha256": "8b3ab05abae0bf557953f037a1914018a730098ee4bad6a4e3437fcf387a3ba3",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.6.1.zip",
-  "safari_sha256": "5752438da6fcdc74fd091dbfd7a374ea15f8cde79b2b23bde3431dab3c6451ff"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.6.2.zip",
+  "sha256": "18e09f6a5de364b9a50907bdde1d5862f63c21278ce023587564948c45f783fc",
+  "changelog": "Create a template or signature directly from Email studio. Start with a blank design and keep your saved work and pinned templates. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.6.2.zip",
+  "firefox_sha256": "1867c2863793a1b5a46ab333226df824af3aec503308b83c5bae8318d4081ae7",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.6.2.zip",
+  "safari_sha256": "43218a880b9c07a97eae16a550f896c2a0d457eaad6a4388b21512bfd6492162"
 }
