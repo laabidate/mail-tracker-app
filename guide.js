@@ -19,6 +19,19 @@
   const extra = element("step-extra");
   const progress = /** @type {HTMLElement} */ (dialog.querySelector(".progress"));
 
+  // Trigger each demonstration once. Everything remains visible without scripting.
+  if ("IntersectionObserver" in window && window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches) {
+    const reveal = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add("in-view");
+        reveal.unobserve(entry.target);
+      }
+    }, { threshold: 0.18 });
+    document.querySelectorAll(".studio-intro, .feature-grid article").forEach(node => reveal.observe(node));
+    window.addEventListener("pagehide", () => reveal.disconnect(), { once: true });
+  }
+
   const browsers = {
     chrome: { name: "Chrome", address: "chrome://extensions", mode: [91,30], load: [29,70] },
     brave: { name: "Brave", address: "brave://extensions/", mode: [89,31], load: [28,70] },

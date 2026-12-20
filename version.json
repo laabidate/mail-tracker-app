@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
-  "latest_version": "0.8.0",
+  "version": "0.8.2",
+  "latest_version": "0.8.2",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.0.zip",
-  "sha256": "0a13c96bc81a1cd8568c1d2684be6a8c16ae3777694085d3cd1b92b38c375958",
-  "changelog": "Sign in with Google, request administrator approval and optionally sync requested Gmail confirmations. Includes stricter account and browser checks.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.0.zip",
-  "firefox_sha256": "77dba954084eed776a6db30a5823dedbca7ef4b6a4365707d4a16e951a3495c9",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.0.zip",
-  "safari_sha256": "a053a5744066163a23547d7bc6d286e9620043d2d095d5889612e7e89188017c"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.2.zip",
+  "sha256": "88a422bcac7d47519cc2bccced34c2b8a418c743a02f8514d30eb1d48e9cf967",
+  "changelog": "New motion for activity, browser selection and email design. Use direct links for animated GIFs in HTML templates and signatures.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.2.zip",
+  "firefox_sha256": "04b2a30b44dcdb4b8be5f23368e5a4cfcedffe707ece116104625e8213b8c8bc",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.2.zip",
+  "safari_sha256": "f3386ff196b7039b20d65241e612aeb5e169391dc87e452be4e1dfa2a5df9c81"
 }
