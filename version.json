@@ -4,7 +4,7 @@
   "release_date": "2026-12-20",
   "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.2.zip",
   "sha256": "dcbc4bed369d944a0b062f8ae475caba23e38b7285974b5bdc58fa859fc0b887",
-  "changelog": "Request a read reply also offers optional Google identity confirmation on mobile and desktop (testing). Email replies remain available. Reload Gmail after updating.",
+  "changelog": "Request a read reply offers optional Google confirmation on mobile and desktop. Review your Google account before confirming or reply by email.",
   "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.2.zip",
   "firefox_sha256": "23721fea4e1fb07d8eccd0aa434e7309902c9a5c02d23d638e28ddf88ccce8eb",
   "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.2.zip",

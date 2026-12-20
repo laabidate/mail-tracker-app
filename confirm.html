@@ -16,7 +16,12 @@ h1{font-size:clamp(28px,6vw,37px);line-height:1.1;letter-spacing:-.045em;margin:
 <h1>Confirm reading</h1>
 <section hidden id="details"><p>Send your email address and confirmation time to <strong id="sender"></strong>.</p>
 <p>Choose the Google account that received this message. We won’t access your inbox. You’ll confirm in a separate step.</p>
-<div id="google"></div><button id="submit" hidden>Confirm reading</button></section>
+<div id="google"></div>
+<div id="review" hidden>
+<p>Confirm as <strong id="account"></strong></p>
+<button id="submit" type="button">Confirm reading</button>
+<button id="switch" type="button" style="background:#f2edff;color:#492790;margin-block-start:8px">Change account</button>
+</div></section>
 <p role="status" id="status">Checking the link…</p>
 <footer>You can close this page without confirming or use the email reply option in the original message. <a href="privacy.html">Privacy</a></footer>
-</main><script src="confirm.js"></script></body></html>
+</main><script src="confirm.js?v=production-1"></script></body></html>
