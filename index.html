@@ -76,7 +76,7 @@
         </fieldset>
         <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
         <div class="actions">
-          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.0.zip" download>
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.1.zip" download>
             <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
             <span id="download-text" aria-live="polite">Download for Chrome</span>
           </a>
@@ -85,7 +85,7 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><span id="version">v0.9.0</span> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="meta"><span id="version">v0.9.1</span> <b>·</b> ZIP <b>·</b> Manual install</p>
         <p class="access">Sign in with Google after installation. New accounts need approval.</p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
@@ -144,7 +144,7 @@
           </div>
         </article>
       </div>
-      <p class="fineprint">Strict mode counts an opt-in receipt from the recipient’s extension or a reply quoting the tracked message. A message may be read without confirmation.</p>
+      <p class="fineprint">A “Possible open” is a filtered image request. Only a receipt or a matching reply counts as confirmation. A message may be read without confirmation.</p>
     </section>
 
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
@@ -163,7 +163,7 @@
         <p>Reload Gmail after signing in. Compose a message and check that the control beside Send says <strong>Tracked</strong>. After sending, look for the subject under <strong>Last 3 emails</strong> in Mail Tracker. You can check this before the recipient opens the email.</p>
       </details>
       <details><summary>Does an open mean someone read my email?</summary>
-        <p>Strict mode counts one confirmation per recipient. A recipient using Mail Tracker can opt in to share receipts in Settings under Focus &amp; privacy. A reply quoting the tracked message can also confirm interaction when you view the conversation. A confirmation cannot prove someone read every word. Image requests and clicks alone do not count.</p>
+        <p>Strict mode counts one confirmation per recipient. A recipient using Mail Tracker can opt in to share receipts in Settings under Focus &amp; privacy. A reply quoting the tracked message can also confirm interaction when you view the conversation. A confirmation cannot prove someone read every word. For recipients without the extension, enable <strong>Request read confirmation</strong> when composing. They can confirm with Google or reply. A “Possible open” never identifies a reader. Images can load automatically or be blocked.</p>
       </details>
       <details><summary>What if I can’t find Load unpacked?</summary>
         <p>Enable Developer mode on the extensions page for your browser. In Edge, expand the side menu if it is hidden. If your organization manages your browser, it may restrict manual installation. Check with your IT team.</p>

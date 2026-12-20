@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
-  "latest_version": "0.9.0",
+  "version": "0.9.1",
+  "latest_version": "0.9.1",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.0.zip",
-  "sha256": "d155778d235767b82582f1791a5e36c5abe60319c2c6e40e8701cecdc27e5d8f",
-  "changelog": "Student plans with admin controls, tracking allowances, safer account sessions and improved Gmail sync. No payment required in the extension.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.0.zip",
-  "firefox_sha256": "e96da6bb8de5b5422fbdd7e841059ff2ffb646b0d32f5c5e98c4036ba0334742",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.0.zip",
-  "safari_sha256": "c19fe4b6d1f04c52ce561b7180a5d5fc19f4535fa6970bf64ba34238db665790"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.1.zip",
+  "sha256": "ecf4f1a24480e28c065cf5c3fd186cbd243fe000f4581b530bf4a3f0386d11e7",
+  "changelog": "See possible opens separately from confirmations in Gmail and your dashboard. Improved filtering for sender views and automatic image requests.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.1.zip",
+  "firefox_sha256": "d6df9f7542356ff7e231670ea1a2f4ed337a97222bcad284c0c63d77db58c8a2",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.1.zip",
+  "safari_sha256": "454e7b0b60b26ed26cda76ce1cc5e36ce2f5d8d6a41a63f8480ca0d7ff30117e"
 }
