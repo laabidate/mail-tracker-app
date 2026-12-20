@@ -1,12 +1,12 @@
 {
-  "version": "0.8.5",
-  "latest_version": "0.8.5",
+  "version": "0.8.6",
+  "latest_version": "0.8.6",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.5.zip",
-  "sha256": "b046c9221b56d0252c67e0d9d060111eaf546ec4d3c60e09994d1920b7596431",
-  "changelog": "Cloudflare download delivery and backup update checks. Supabase continues to handle accounts and tracking.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.5.zip",
-  "firefox_sha256": "216cafc23775fb343e171286e98605b7a713ccf9710d6ba4e5c4684228781bfd",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.5.zip",
-  "safari_sha256": "d6a6c4a022a5c5b6b07eb905499ba478620b05a2f27f5f7e22b6186f213ae794"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.6.zip",
+  "sha256": "2660fb6f6873e552f1d0ec76f46eeef75dba2cf0a7b9fee91b3508d49cf7bfbe",
+  "changelog": "Separate recipient and sender Gmail tabs. Enable optional confirmation requests for new tracked messages in Settings.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.6.zip",
+  "firefox_sha256": "8effa5864c08497bc6f2c0faec76adc379dd3885f9af69180541b26372943010",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.6.zip",
+  "safari_sha256": "f6efe0c5dd59bde331ddbacc147396f040834b971ab837a0bbcdd6478f41bc26"
 }
