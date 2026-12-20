@@ -1,12 +1,12 @@
 {
-  "version": "0.8.6",
-  "latest_version": "0.8.6",
+  "version": "0.8.7",
+  "latest_version": "0.8.7",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.6.zip",
-  "sha256": "2660fb6f6873e552f1d0ec76f46eeef75dba2cf0a7b9fee91b3508d49cf7bfbe",
-  "changelog": "Separate recipient and sender Gmail tabs. Enable optional confirmation requests for new tracked messages in Settings.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.6.zip",
-  "firefox_sha256": "8effa5864c08497bc6f2c0faec76adc379dd3885f9af69180541b26372943010",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.6.zip",
-  "safari_sha256": "f6efe0c5dd59bde331ddbacc147396f040834b971ab837a0bbcdd6478f41bc26"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.7.zip",
+  "sha256": "0a50698512061a753667bee5fe83995e8d303f9163dc7ea5b9003948431f3339",
+  "changelog": "Add your second Gmail address in Settings to see local opens in this browser. Local opens stay separate from signed receipts.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.7.zip",
+  "firefox_sha256": "6ad38ec9d24de05c2251b42aba51c0dd051bb2489e4be9c966d320f7d0919676",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.7.zip",
+  "safari_sha256": "98a0922306776b0379bb53b8be1b5f66dd9d59232365fee48d5a2a2c97c65885"
 }
