@@ -1,12 +1,12 @@
 {
-  "version": "0.8.4",
-  "latest_version": "0.8.4",
+  "version": "0.8.5",
+  "latest_version": "0.8.5",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.4.zip",
-  "sha256": "9bb44846a1e890af4ce749a6a22071abd5749324f335252780a537736d160765",
-  "changelog": "Improved Gmail send detection, signed-in account details and automatic statistics refresh. Compact signatures for new and saved designs. Refresh Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.4.zip",
-  "firefox_sha256": "71a98b702fe10cf6743f7e762200ebb563172074f8b2e7e81f072eda11fe8f0f",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.4.zip",
-  "safari_sha256": "6172bd0a19212013d89478bf005d7f2eafa508a964e6e287d747e90d80f8487a"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.5.zip",
+  "sha256": "b046c9221b56d0252c67e0d9d060111eaf546ec4d3c60e09994d1920b7596431",
+  "changelog": "Cloudflare download delivery and backup update checks. Supabase continues to handle accounts and tracking.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.5.zip",
+  "firefox_sha256": "216cafc23775fb343e171286e98605b7a713ccf9710d6ba4e5c4684228781bfd",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.5.zip",
+  "safari_sha256": "d6a6c4a022a5c5b6b07eb905499ba478620b05a2f27f5f7e22b6186f213ae794"
 }

@@ -55,7 +55,7 @@
   let digest = "";
   const localFile = location.protocol === "file:";
 
-  // Use the locally hosted ZIP only. The extension also uses version.json for remote updates.
+  // Use the local release digest to authenticate mirrored files. The extension also uses version.json for remote updates.
   async function loadRelease() {
     if (localFile) return;
     try {
@@ -258,7 +258,9 @@
     else element("download").append(status);
     try {
       await ready;
-      const response = await fetch(download.href, { signal: AbortSignal.timeout(30000) });
+      /** @param {string} url @param {number} timeout */
+      async function verified(url, timeout) {
+      const response = await fetch(url, { signal: AbortSignal.timeout(timeout), credentials:"omit", redirect:"error", referrerPolicy:"no-referrer" });
       if (!response.ok) throw new Error("File unavailable");
       const bytes = await response.arrayBuffer();
       if (new DataView(bytes).getUint32(0) !== 0x504b0304) throw new Error("Invalid ZIP");
@@ -267,6 +269,12 @@
         const actual = Array.from(hash, byte => byte.toString(16).padStart(2,"0")).join("");
         if (actual !== digest) throw new Error("Release mismatch");
       }
+      return bytes;
+      }
+      const fallback = () => verified(download.href, 30000);
+      const bytes = digest && window.crypto.subtle
+        ? await verified("https://mail-tracker-releases.pages.dev/downloads/" + filename, 8000).catch(fallback)
+        : await fallback();
       const file = document.createElement("a");
       file.href = URL.createObjectURL(new Blob([bytes], {type:"application/zip"}));
       file.download = filename;
