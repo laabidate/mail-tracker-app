@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
-  "latest_version": "0.7.0",
-  "release_date": "2026-12-19",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.0.zip",
-  "sha256": "3eb1748861b17a5c0f418c5e6c794ad3704b48cac91d55f61c165bd7654660f9",
-  "changelog": "In Gmail, open tracking options and choose Request a read reply. Open the returned email with this extension within 30 days. Link requests no longer identify a recipient. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.0.zip",
-  "firefox_sha256": "47ef8ca54c82dd2dc6922f6e52e4a990bb4f21161010202110acacd19656eaac",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.0.zip",
-  "safari_sha256": "496c64f4b0daceb8745e21d827c14a3622f9f3a91e828a8f728ede8695e7d297"
+  "version": "0.7.1",
+  "latest_version": "0.7.1",
+  "release_date": "2026-12-20",
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.1.zip",
+  "sha256": "8166e8566c021f7c47d71bf4079aa49be965ebd85f42719bf8dd0d8d1e369752",
+  "changelog": "Request a read reply in Gmail. Approved recipients using Mail Tracker can confirm directly without sending an email. Others can still reply by email. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.1.zip",
+  "firefox_sha256": "c58f2f1b971d4e7437c3c40436bcc6be01599a31208b20dfc072e11bea2d1272",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.1.zip",
+  "safari_sha256": "65b674343190e2ea8a76f38b911aeb32858cf91b36a016fb39fa2bd2aaa667fa"
 }
