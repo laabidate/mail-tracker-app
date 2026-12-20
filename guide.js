@@ -69,6 +69,9 @@
       digest = release.sha256.toLowerCase();
       download.href = "downloads/" + filename;
       element("version").textContent = "v" + release.version;
+      document.querySelectorAll("[data-release]").forEach(node => {
+        node.textContent = "v" + release.version;
+      });
       if (dialog.open && !position) render();
     } catch { /* The static download link is the packaged fallback. */ }
   }

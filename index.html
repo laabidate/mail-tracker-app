@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffefa">
   <title>Mail Tracker for Gmail · Download &amp; installation guide</title>
-  <meta name="description" content="Get open notifications and track link clicks in Gmail. Download Mail Tracker and follow the visual setup guide for Chrome, Brave, Opera or Edge.">
+  <meta name="description" content="Compare Gmail trackers, preview Mail Tracker alerts and explore student plans from 20 MAD a month. Download the desktop extension with a visual setup guide.">
   <meta property="og:title" content="Mail Tracker for Gmail">
   <meta property="og:description" content="Choose your desktop browser and follow the illustrated guide to your first tracked email.">
   <meta property="og:type" content="website">
@@ -14,12 +14,16 @@
   <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="guide.css">
   <script defer src="guide.js"></script>
+  <script defer src="alerts.js"></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
     <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
     <symbol id="checks" viewBox="0 0 24 24"><path d="m1 12 5 5L16 6m-5 9 2 2L23 6"/></symbol>
+    <symbol id="possible" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="local" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4m-3-11 2 2 4-4"/></symbol>
+    <symbol id="listen" viewBox="0 0 24 24"><path d="M4 10v4m4-8v12m4-15v18m4-14v10m4-7v4"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
     <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-2 2-2a4.5 4.5 0 0 1 6.5 6.5l-2 2m-4.5 3.5-2 2a4.5 4.5 0 0 1-6.5-6.5l2-2"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10q0 2 2 2"/></symbol>
@@ -33,6 +37,9 @@
     <nav aria-label="Main">
       <a href="#features">Features</a>
       <a href="#templates">Templates</a>
+      <a href="#automation">Automation</a>
+      <a href="#compare">Compare</a>
+      <a href="#plans">Plans</a>
       <button class="as-link" data-guide>Install guide</button>
       <a href="#faq">FAQ</a>
     </nav>
@@ -45,8 +52,8 @@
         <img src="brand/letter.svg" class="sticker letter" alt="" width="240" height="228">
         <img src="brand/bell.svg" class="sticker bell" alt="" width="240" height="228">
         <div class="gmail-label"><svg aria-hidden="true" width="20" height="16"><use href="#gmail"/></svg> Built for Gmail</div>
-        <h1 id="headline">Know when your<br>emails are <span>opened.<svg viewBox="0 0 300 19" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16Q75 -7 218 4Q267 7 297 15Q301 18 294 18Q151 1 9 19Q-1 20 3 16" fill="#ffc13c"/></svg></span></h1>
-        <p class="subtitle">Track email opens and link clicks, and get real&#8209;time<br class="wide"> notifications right inside Gmail.</p>
+        <h1 id="headline">See what happens<br>after you <span>send.<svg viewBox="0 0 300 19" preserveAspectRatio="none" aria-hidden="true"><path d="M3 16Q75 -7 218 4Q267 7 297 15Q301 18 294 18Q151 1 9 19Q-1 20 3 16" fill="#ffc13c"/></svg></span></h1>
+        <p class="subtitle">Track opens and clicks in Gmail, request confirmation<br class="wide"> and set a reminder to follow up.</p>
       </div>
       <div id="download" class="download">
         <fieldset>
@@ -85,11 +92,28 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><span id="version">v0.9.1</span> <b>·</b> ZIP <b>·</b> Manual install</p>
-        <p class="access">Sign in with Google after installation. New accounts need approval.</p>
+        <p class="meta"><a href="#features">New in <span id="version">v0.9.1</span></a> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="access">Sign in with Google after installation. New accounts need approval. <a href="#plans">Plans from 20 MAD/month</a></p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
       </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="feature-title">
+      <div class="release-tag">Latest update <span data-release>v0.9.1</span></div>
+      <h2 id="feature-title">What the marks <em>mean.</em></h2>
+      <p class="section-intro">Gmail can load images automatically. Mail Tracker now shows possible opens separately and filters out known previews and sender activity.</p>
+      <dl class="meaning">
+        <div><dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>Sent</dt>
+          <dd>You sent a tracked message. No open signal has arrived yet.</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#possible"/></svg>Possible open</dt>
+          <dd>An image loaded. This stays out of confirmed counts and read alerts.</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#checks"/></svg>Opened</dt>
+          <dd>A receipt or matching reply confirmed activity for a recipient.</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#local"/></svg>Opened locally</dt>
+          <dd>Your linked second inbox showed the message in this browser.</dd></div>
+      </dl>
+      <p class="fineprint">Need a direct response? Select <strong>Request read confirmation</strong> while composing. Recipients can confirm with Google or reply.</p>
     </section>
 
     <section class="studio-intro wrap" id="templates" aria-labelledby="studio-title">
@@ -110,41 +134,129 @@
       </svg>
       <div>
         <h2 id="studio-title">Email templates <em>&amp; signatures</em></h2>
-        <p>Choose a layout or create your own template. Add your signature in Gmail, with an optional animated GIF from a direct link.</p>
+        <p>Choose a layout or create your own template with blocks or HTML. Add a logo or animated GIF by direct link. Save a signature and insert it automatically in Gmail.</p>
       </div>
     </section>
 
-    <section class="features wrap" id="features" aria-labelledby="feature-title">
-      <h2 id="feature-title">After you hit <em>send.</em></h2>
+    <section class="features wrap" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">A closer look <em>inside Gmail.</em></h2>
       <div class="feature-grid">
         <article class="opens">
-          <h3>See opens in Sent</h3>
-          <p>Check the marks beside each tracked email to see whether an open was detected.</p>
+          <h3>Scan your Sent folder</h3>
+          <p>Check the marks beside each message and open it for a timeline. Animated alerts slide in as confirmations arrive.</p>
           <div class="inbox example" aria-hidden="true">
-            <div><svg width="20" height="16"><use href="#gmail"/></svg> Sent</div>
+            <div><svg width="20" height="16"><use href="#gmail"/></svg> Sent <small>Preview</small></div>
             <div><span class="person">JD</span> Jamie <span>Project brief</span> <svg class="icon"><use href="#checks"/></svg></div>
             <div><span class="person">AL</span> Alex <span>Friday meeting</span> <svg class="icon" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></svg></div>
           </div>
         </article>
         <article class="clicks">
           <h3>Follow link clicks</h3>
-          <p>Turn on link tracking to see when someone clicks a link you shared.</p>
+          <p>Turn on click tracking to see activity on a shared link. A click stays separate from a read receipt.</p>
           <div class="url-example example" aria-hidden="true">
             <span><svg class="icon"><use href="#link"/></svg> Project proposal</span>
             <strong>2 clicks</strong>
             <svg class="pointer" viewBox="0 0 32 36"><path d="M3 2 28 19 17 21 12 32Z" fill="#191722" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
           </div>
         </article>
-        <article class="alerts">
-          <div><h3>Get notified as you work</h3>
-          <p>Open alerts help you decide when to follow up. You can switch tracking off for individual messages.</p></div>
-          <div class="notice example" aria-hidden="true">
+        <article class="alerts" id="sounds">
+          <div><h3>Hear the difference</h3>
+          <p>Pick from 11 tones for sends, opens, clicks and reminders. Set the volume, mute individual events or hide message details in private alerts.</p>
+          <div class="tone-controls" role="group" aria-label="Preview notification sounds" hidden>
+            <button type="button" data-tone="bamboo" aria-label="Preview Bamboo for sent mail"><svg class="icon" aria-hidden="true"><use href="#listen"/></svg>Bamboo</button>
+            <button type="button" data-tone="harp" aria-label="Preview Harp for confirmed opens"><svg class="icon" aria-hidden="true"><use href="#listen"/></svg>Harp</button>
+            <button type="button" data-tone="piano" aria-label="Preview Piano for reminders"><svg class="icon" aria-hidden="true"><use href="#listen"/></svg>Piano</button>
+          </div>
+          <p class="audio-note" role="status" hidden>Audio playback is unavailable here. You can still preview the alert animation.</p>
+          </div>
+          <div class="notice example" role="status" aria-atomic="true">
             <img src="brand/mail-tracker-icon.svg" width="40" height="40" alt="">
-            <div><strong>Mail Tracker</strong><br>“Project brief” was opened</div><small>now</small>
+            <div><strong>Mail Tracker</strong><br><span id="demo-alert">“Project brief” was opened</span></div><small>Preview</small>
           </div>
         </article>
       </div>
-      <p class="fineprint">A “Possible open” is a filtered image request. Only a receipt or a matching reply counts as confirmation. A message may be read without confirmation.</p>
+      <p class="fineprint">Sample activity. Sound plays only when you press a tone. The animations respect your device’s reduced motion setting.</p>
+    </section>
+
+    <section class="info-section wrap" id="automation" aria-labelledby="automation-title">
+      <h2 id="automation-title">What runs <em>automatically?</em></h2>
+      <p class="section-intro">Choose your rules once. Mail Tracker can remind you to follow up. You write and send the message yourself.</p>
+      <div class="table-shell">
+        <table class="automation" aria-labelledby="automation-title">
+          <thead><tr><th scope="col">When</th><th scope="col">What happens</th><th scope="col">Where to set it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">On compose</th><td>Your default signature appears in a new draft.</td><td>Email studio → Signatures</td></tr>
+            <tr><th scope="row">On send</th><td>Tracking skips messages that include an excluded address or domain.</td><td>Settings → Focus &amp; privacy</td></tr>
+            <tr><th scope="row">On confirmation</th><td>Gmail updates the check marks. You can get an alert and a tone.</td><td>Settings → Notification sounds</td></tr>
+            <tr><th scope="row">When a reply arrives</th><td>Optional Gmail sync checks for matching confirmation replies while your browser is running.</td><td>Settings → Connect Gmail</td></tr>
+            <tr><th scope="row">At your deadline</th><td>Get a reminder every time, only if there’s no confirmed open, or only if there’s no click.</td><td>Emails &amp; Activity → Message details</td></tr>
+            <tr><th scope="row">During study time</th><td>Pause alerts for 25, 50 or 90 minutes, or schedule daily quiet hours.</td><td>Settings → Focus &amp; privacy</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="info-section wrap" id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">Compare <em>Gmail trackers.</em></h2>
+      <p class="section-intro">The first row shows what each entry plan includes. The rows below cover selected features across free and paid plans.</p>
+      <div class="table-shell">
+        <table class="comparison" aria-labelledby="compare-title">
+          <thead><tr><th scope="col">Feature</th><th scope="col"><img src="brand/mail-tracker-icon.svg" alt="" width="25" height="25">Mail Tracker</th><th scope="col">Mailsuite</th><th scope="col">Streak</th><th scope="col">Right Inbox</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entry plan</th>
+              <td data-app="Mail Tracker">Basic · 7 tracked emails a week for 20 MAD/month</td>
+              <td data-app="Mailsuite">Free · Unlimited tracking with first-open history</td>
+              <td data-app="Streak">Free · Email and link tracking included</td>
+              <td data-app="Right Inbox">Free · 5 tracked emails a month</td></tr>
+            <tr><th scope="row">Activity in Gmail</th>
+              <td data-app="Mail Tracker">Possible opens, local views, confirmations and clicks</td>
+              <td data-app="Mailsuite">Double checks, repeat-open alerts and clicks</td>
+              <td data-app="Streak">Email views and tracked links</td>
+              <td data-app="Right Inbox">Open and link click tracking</td></tr>
+            <tr><th scope="row">Follow-ups</th>
+              <td data-app="Mail Tracker">Personal reminders based on opens or clicks</td>
+              <td data-app="Mailsuite">Alerts when a reply is overdue</td>
+              <td data-app="Streak">Mail merge follow-ups if there’s no reply</td>
+              <td data-app="Right Inbox">Reminders and automated email sequences</td></tr>
+            <tr><th scope="row">Reusable content</th>
+              <td data-app="Mail Tracker">Block and HTML templates, automatic signatures</td>
+              <td data-app="Mailsuite">Templates and personalized mail merge</td>
+              <td data-app="Streak">Reusable snippets and mail merge</td>
+              <td data-app="Right Inbox">Templates and multiple signatures</td></tr>
+            <tr><th scope="row">Other tools</th>
+              <td data-app="Mail Tracker">Study timers, quiet hours and custom tones</td>
+              <td data-app="Mailsuite">PDF tracking and e-signatures</td>
+              <td data-app="Streak">CRM pipelines and team sharing</td>
+              <td data-app="Right Inbox">Recurring emails and private notes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="references">Selected features from the providers’ pages, checked 20 December 2026.
+        <a href="https://mailsuite.com/en/pricing">Mailsuite</a>
+        <a href="https://www.streak.com/pricing">Streak</a>
+        <a href="https://support.streak.com/en/articles/2348155-mail-merge-with-automatic-follow-up">Streak follow-ups</a>
+        <a href="https://www.rightinbox.com/pricing">Right Inbox</a>
+        <a href="https://www.rightinbox.com/features/email-tracking">Right Inbox tracking</a>
+      </p>
+    </section>
+
+    <section class="info-section wrap" id="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title">Plans for <em>your inbox.</em></h2>
+      <p class="section-intro">One download for all three plans. Your administrator assigns your plan. There’s no checkout or automatic billing.</p>
+      <div class="table-shell">
+        <table class="plans" aria-labelledby="plans-title">
+          <thead><tr><th scope="col">Plan</th><th scope="col">Basic</th><th scope="col">Pro</th><th scope="col">Pro Max</th></tr></thead>
+          <tbody>
+            <tr class="prices"><th scope="row">Per month</th><td>20 <small>MAD</small></td><td>50 <small>MAD</small></td><td>70 <small>MAD</small></td></tr>
+            <tr><th scope="row">Tracked emails</th><td>7 per week</td><td>10 per day</td><td>Unlimited</td></tr>
+            <tr><th scope="row">Saved templates</th><td>1</td><td>5</td><td>20</td></tr>
+            <tr><th scope="row">Saved signatures</th><td>1</td><td>3</td><td>20</td></tr>
+            <tr><th scope="row">Dashboard ads</th><td>In-app promotions</td><td>None</td><td>None</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fineprint">Basic resets on Monday at midnight and Pro resets daily at midnight, Morocco time.<br>At the tracking limit, Gmail still sends your email without tracking.</p>
+      <a class="pill primary" href="#download">Choose your browser <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </section>
 
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
