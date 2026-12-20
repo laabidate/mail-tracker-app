@@ -1,12 +1,12 @@
 {
-  "version": "0.7.1",
-  "latest_version": "0.7.1",
+  "version": "0.7.2",
+  "latest_version": "0.7.2",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.1.zip",
-  "sha256": "8166e8566c021f7c47d71bf4079aa49be965ebd85f42719bf8dd0d8d1e369752",
-  "changelog": "Request a read reply in Gmail. Approved recipients using Mail Tracker can confirm directly without sending an email. Others can still reply by email. Reload Gmail after updating.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.1.zip",
-  "firefox_sha256": "c58f2f1b971d4e7437c3c40436bcc6be01599a31208b20dfc072e11bea2d1272",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.1.zip",
-  "safari_sha256": "65b674343190e2ea8a76f38b911aeb32858cf91b36a016fb39fa2bd2aaa667fa"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.2.zip",
+  "sha256": "dcbc4bed369d944a0b062f8ae475caba23e38b7285974b5bdc58fa859fc0b887",
+  "changelog": "Request a read reply also offers optional Google identity confirmation on mobile and desktop (testing). Email replies remain available. Reload Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.2.zip",
+  "firefox_sha256": "23721fea4e1fb07d8eccd0aa434e7309902c9a5c02d23d638e28ddf88ccce8eb",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.2.zip",
+  "safari_sha256": "3943f5e12864f8c9615f36e164cbf3463263838d4deb4ee579b477ba4126f7b8"
 }
