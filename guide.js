@@ -126,8 +126,8 @@
       },
       {
         title: "Sign in to Mail Tracker",
-        text: "Open Mail Tracker in your current browser profile. If you’re already signed in, continue to Gmail. New access requests are temporarily unavailable. Contact your administrator if you need access.",
-        picture: '<img class="shot" src="guide/sign-in.png" alt="">', point: [56,66], screenshot: true,
+        text: "Open Mail Tracker and select <strong>Continue with Google</strong>. Choose your Gmail or Google Workspace account. Once your administrator approves access, select <strong>Check status</strong>.",
+        picture: '<div class="scene results"><div class="line">' + logo + '<strong>Mail Tracker</strong></div><b>Sign in</b><div class="line"><span class="sim-button">Continue with Google</span></div></div>', point: ".sim-button",
         tip: "One email works in one browser profile. Contact your administrator before changing browsers, switching computers or reinstalling.",
       },
       {

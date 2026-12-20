@@ -28,7 +28,7 @@
     </div>
     <p class="guarantee-body">
       <strong>Pulsemail / OmniTrack strictly does not read, process, store, or transmit the body content of your emails or your email attachments.</strong>
-      Our extension interacts with Gmail only to append invisible tracking identifiers upon sending and to surface status signals in your inbox.
+      The extension adds tracking controls to Gmail and optionally checks for requested confirmation replies.
     </p>
   </div>
 
@@ -80,8 +80,13 @@
           </tr>
           <tr>
             <td><strong>Account Credentials</strong></td>
-            <td>Contact email, access decision, session identifiers, a random installation ID and a hash of the public key for that browser</td>
-            <td>The administrator reviews requests. Supabase stores the browser binding and a short-lived keyed hash of the network address for rate limiting. Resend processes the contact email to send approval notices. The installation’s private key stays in the browser.</td>
+            <td>Google email, access decision, session identifiers and random browser installation ID</td>
+            <td>Google verifies your address. Supabase checks the identity token, keeps a one-time challenge digest and manages account sessions, approval and browser binding.</td>
+          </tr>
+          <tr>
+            <td><strong>Optional Gmail sync</strong></td>
+            <td>Gmail metadata, mailbox change signals and confirmation replies</td>
+            <td>With separate permission the extension checks new inbox senders and subjects. Only matching confirmation references and addresses are submitted to Supabase for validation. Google Pub/Sub delivers mailbox addresses and history identifiers to our verifier. For active accounts we store a change timestamp. A history cursor stays in your browser. Gmail access tokens stay in browser session storage until expiry or disconnection. Stop in Settings or revoke permission in your Google Account. Google may deliver change signals until its watch expires. We discard inactive signals.</td>
           </tr>
         </tbody>
       </table>
@@ -93,7 +98,7 @@
     <p>To preserve your privacy and your recipients’ confidentiality, Pulsemail guarantees that it will <strong>NEVER</strong>:</p>
     <ul>
       <li><strong>Read, inspect, or store your email body text or HTML content.</strong></li>
-      <li><strong>Access your incoming emails or read emails sent to you by other people.</strong></li>
+      <li><strong>Download incoming message bodies through Gmail sync.</strong></li>
       <li><strong>Collect or inspect attached documents or files.</strong> (When tracking a PDF link, we only log that the link destination was opened).</li>
       <li><strong>Access your Google account password, Google Drive, Contacts, or Calendar.</strong></li>
       <li><strong>Sell, rent, monetize, or trade any user or recipient data to third parties, advertising brokers, or data aggregators.</strong></li>
@@ -108,7 +113,7 @@
     </p>
     <p>
       <strong>Optional Google confirmation</strong> opens a page with the sender address and random request reference. Google Sign-In provides identity information. Only after you confirm do we send the ID token to our Supabase verifier. We check the address against the original recipients and record the matching email and confirmation time for the sender. We do not store the ID token or request inbox access. You can decline by closing the page.
-      <strong>Requested replies</strong> are off by default. If selected, a visible email link includes the sender’s address and a random message reference. It opens a draft in the recipient’s mail app. Sending is optional. Approved recipients using the extension can instead confirm directly within Gmail. This shares the recipient address and confirmation time with the sender without sending a reply. The button requires an explicit click. When the sender opens the reply in Gmail, the extension checks its subject reference and From address against the original recipients. The reference is stored with the tracked message and accepted for 30 days. A matched reply is evidence of interaction, not a verified identity.
+      <strong>Requested replies</strong> are off by default. If selected, a visible email link includes the sender’s address and a random message reference. It opens a draft in the recipient’s mail app. Sending is optional. Approved recipients using the extension can instead confirm directly within Gmail. This shares the recipient address and confirmation time with the sender without sending a reply. The button requires an explicit click. When the sender opens the reply in Gmail or enables Gmail sync, the extension checks its subject reference and From address against the original recipients. The reference is stored with the tracked message and accepted for 30 days. A matched reply is evidence of interaction, not a verified identity.
       <strong>Optional read receipts</strong> are off by default. If you enable them in Settings, viewing a tracked message in a focused Gmail tab shares your account email and the confirmation time with the sender. This requires an approved account matching an original recipient. Turn off the setting on this browser to stop future automatic receipts. No message text is collected.
     </p>
     <p>

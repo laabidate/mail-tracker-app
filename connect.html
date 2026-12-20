@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'unsafe-inline' https://accounts.google.com/gsi/style; frame-src https://accounts.google.com/gsi/; connect-src https://accounts.google.com/gsi/; img-src 'self' data:; font-src 'self'; form-action 'none'">
+<title>Connect Google · Mail Tracker</title>
+<style>
+@font-face{font-family:DM;src:url(brand/dm-sans.woff2)}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 85% 0,#e1d4ff,transparent 56%),#f7f5fc;font:16px/1.5 DM,system-ui;color:#231b38;padding:16px}
+main{width:min(480px,100%);inline-size:min(480px,100%);min-width:0;background:white;border-radius:30px;padding:clamp(20px,5vw,40px);box-shadow:0 22px 64px #29194b12}
+header{display:flex;align-items:center;gap:10px;font-weight:700}header span{margin-left:auto;border-radius:24px;background:#ece4ff;color:#50309d;padding:5px 11px;font-size:12px}
+h1{font-size:clamp(28px,6vw,37px);line-height:1.1;letter-spacing:-.045em;margin:36px 0 16px}p{color:#5e576e}strong{color:#4b30a0;overflow-wrap:anywhere}button{background:#5a35c5;color:white;border:0;border-radius:24px;font:inherit;font-weight:700;padding:12px 22px;cursor:pointer}button:disabled{opacity:.6}footer{border-top:1px solid #eeeaf6;padding-top:18px;margin-top:28px;font-size:14px;color:#655e72}a{color:#5533b5}#status{font-size:14px}#google{min-height:8px}
+</style></head>
+<body><main>
+<header><img src="brand/mail-tracker-icon.svg" width="36" height="36" alt="">Mail Tracker<span>Google</span></header>
+<h1 id="heading">Connect your account</h1>
+<p id="details">Start from Mail Tracker in your browser. Only an active request from the extension can use this page.</p>
+<div id="google"></div>
+<button type="button" id="connect" hidden>Connect Gmail</button>
+<p id="status" role="status" aria-live="polite"></p>
+<footer>Return to the extension when you finish. You can close this tab to cancel. <a href="privacy.html">Privacy</a> · <a href="./">Installation guide</a></footer>
+</main><script src="connect.js"></script></body></html>

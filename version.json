@@ -1,12 +1,12 @@
 {
-  "version": "0.7.2",
-  "latest_version": "0.7.2",
+  "version": "0.8.0",
+  "latest_version": "0.8.0",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.7.2.zip",
-  "sha256": "dcbc4bed369d944a0b062f8ae475caba23e38b7285974b5bdc58fa859fc0b887",
-  "changelog": "Request a read reply offers optional Google confirmation on mobile and desktop. Review your Google account before confirming or reply by email.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.7.2.zip",
-  "firefox_sha256": "23721fea4e1fb07d8eccd0aa434e7309902c9a5c02d23d638e28ddf88ccce8eb",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.7.2.zip",
-  "safari_sha256": "3943f5e12864f8c9615f36e164cbf3463263838d4deb4ee579b477ba4126f7b8"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.0.zip",
+  "sha256": "0a13c96bc81a1cd8568c1d2684be6a8c16ae3777694085d3cd1b92b38c375958",
+  "changelog": "Sign in with Google, request administrator approval and optionally sync requested Gmail confirmations. Includes stricter account and browser checks.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.0.zip",
+  "firefox_sha256": "77dba954084eed776a6db30a5823dedbca7ef4b6a4365707d4a16e951a3495c9",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.0.zip",
+  "safari_sha256": "a053a5744066163a23547d7bc6d286e9620043d2d095d5889612e7e89188017c"
 }

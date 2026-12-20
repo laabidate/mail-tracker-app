@@ -76,7 +76,7 @@
         </fieldset>
         <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
         <div class="actions">
-          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.7.2.zip" download>
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.8.0.zip" download>
             <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
             <span id="download-text" aria-live="polite">Download for Chrome</span>
           </a>
@@ -85,8 +85,8 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><span id="version">v0.7.2</span> <b>·</b> ZIP <b>·</b> Manual install</p>
-        <p class="access">For existing accounts. New access requests are temporarily unavailable.</p>
+        <p class="meta"><span id="version">v0.8.0</span> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="access">Sign in with Google after installation. New accounts need approval.</p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
       </div>
@@ -154,7 +154,10 @@
       </details>
       <details><summary>How do I update and keep my account?</summary>
         <p>Keep your current browser profile and extension folder. Extract the ZIP, copy its contents into the original folder, then select <strong>Reload</strong> on the browser’s extensions page. Refresh Gmail. Avoid uninstalling the extension, which can remove your local settings and templates.</p>
-        <p>New access requests are temporarily unavailable. If you need access or a different browser, contact your administrator before installing.</p>
+        <p>Select <strong>Continue with Google</strong> in the extension to request access. One browser profile per account. Contact your administrator before changing browsers.</p>
+      </details>
+      <details><summary>Can I sync confirmation replies automatically?</summary>
+        <p>In Settings, choose <strong>Connect Gmail</strong> and approve access to email metadata. Keep the browser open. Reconnect when Google access expires. If Google restricts access, you can still open confirmation replies in Gmail. A mailbox change alone never counts as a read.</p>
       </details>
       <details><summary>How do I know if tracking is working?</summary>
         <p>Reload Gmail after signing in. Compose a message and check that the control beside Send says <strong>Tracked</strong>. After sending, look for the subject under <strong>Last 3 emails</strong> in Mail Tracker. You can check this before the recipient opens the email.</p>
