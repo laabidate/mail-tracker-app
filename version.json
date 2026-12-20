@@ -1,12 +1,12 @@
 {
-  "version": "0.8.7",
-  "latest_version": "0.8.7",
+  "version": "0.9.0",
+  "latest_version": "0.9.0",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.7.zip",
-  "sha256": "0a50698512061a753667bee5fe83995e8d303f9163dc7ea5b9003948431f3339",
-  "changelog": "Add your second Gmail address in Settings to see local opens in this browser. Local opens stay separate from signed receipts.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.7.zip",
-  "firefox_sha256": "6ad38ec9d24de05c2251b42aba51c0dd051bb2489e4be9c966d320f7d0919676",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.7.zip",
-  "safari_sha256": "98a0922306776b0379bb53b8be1b5f66dd9d59232365fee48d5a2a2c97c65885"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.0.zip",
+  "sha256": "d155778d235767b82582f1791a5e36c5abe60319c2c6e40e8701cecdc27e5d8f",
+  "changelog": "Student plans with admin controls, tracking allowances, safer account sessions and improved Gmail sync. No payment required in the extension.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.0.zip",
+  "firefox_sha256": "e96da6bb8de5b5422fbdd7e841059ff2ffb646b0d32f5c5e98c4036ba0334742",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.0.zip",
+  "safari_sha256": "c19fe4b6d1f04c52ce561b7180a5d5fc19f4535fa6970bf64ba34238db665790"
 }
