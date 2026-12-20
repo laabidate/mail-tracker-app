@@ -1,12 +1,12 @@
 {
-  "version": "0.8.3",
-  "latest_version": "0.8.3",
+  "version": "0.8.4",
+  "latest_version": "0.8.4",
   "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.3.zip",
-  "sha256": "fd07b3941dd15f06a2ce8c06c7156042d34d6367b403d22b54a0c6ac1354d4da",
-  "changelog": "Improved recipient photos in Gmail and new motion inside the extension dashboard. Respects reduced motion settings.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.3.zip",
-  "firefox_sha256": "f1e2c26e87acb1f9ecedd1bd7090a62eccd8dd4df8ce57d613d7f10576ab315f",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.3.zip",
-  "safari_sha256": "bed16ff50c7fb9fa71e9e47446c088c3695125d958ed14561b458a1b0a545113"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.8.4.zip",
+  "sha256": "9bb44846a1e890af4ce749a6a22071abd5749324f335252780a537736d160765",
+  "changelog": "Improved Gmail send detection, signed-in account details and automatic statistics refresh. Compact signatures for new and saved designs. Refresh Gmail after updating.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.8.4.zip",
+  "firefox_sha256": "71a98b702fe10cf6743f7e762200ebb563172074f8b2e7e81f072eda11fe8f0f",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.8.4.zip",
+  "safari_sha256": "6172bd0a19212013d89478bf005d7f2eafa508a964e6e287d747e90d80f8487a"
 }
