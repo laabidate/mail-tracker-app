@@ -1,12 +1,12 @@
 {
-  "version": "0.9.2",
-  "latest_version": "0.9.2",
-  "release_date": "2026-12-20",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.2.zip",
-  "sha256": "3b1085583bfd786c73006be4690747eae87bb5c357c578874b70c6d3c075a2e4",
-  "changelog": "Get one optional alert for each possible open, separate from confirmed receipts. Admins can assign Basic, Pro or Pro Max at invitation, approval or later.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.2.zip",
-  "firefox_sha256": "3dfcfc753124e556744aa186276444f48d72807c28d7ab3537321a14ad91a7db",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.2.zip",
-  "safari_sha256": "1a15a59c6dfd13c94f1e51f0ad91d780116a36c463c529a65187c6e2594b5bcf"
+  "version": "0.9.6",
+  "latest_version": "0.9.6",
+  "release_date": "2026-12-21",
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.6.zip",
+  "sha256": "d2d4f6b5f808bf3cd5baae7f0afb2fcfa88afcbe534c4ff5a1de0358401cb511",
+  "changelog": "Optional activity alerts and sending reports with local-hour insights.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.6.zip",
+  "firefox_sha256": "e607494ee574d450fb12fb36f96d64a109f0523a0dd97d7d45e40c1a934a966f",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.6.zip",
+  "safari_sha256": "4c07d8aaab4ab52c9a675b9acbfc2dcd8144e5bf3d3ff66977326ea65794deec"
 }

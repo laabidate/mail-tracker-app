@@ -83,7 +83,7 @@
         </fieldset>
         <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
         <div class="actions">
-          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.2.zip" download>
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.6.zip" download>
             <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
             <span id="download-text" aria-live="polite">Download for Chrome</span>
           </a>
@@ -92,7 +92,7 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><a href="#features">New in <span id="version">v0.9.2</span></a> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="meta"><a href="#features">New in <span id="version">v0.9.6</span></a> <b>·</b> ZIP <b>·</b> Manual install</p>
         <p class="access">Sign in with Google after installation. New accounts need approval. <a href="#plans">Plans from 20 MAD/month</a></p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
@@ -100,14 +100,15 @@
     </section>
 
     <section class="features wrap" id="features" aria-labelledby="feature-title">
-      <div class="release-tag">Latest update <span data-release>v0.9.2</span></div>
+      <div class="release-tag">Latest update <span data-release>v0.9.6</span></div>
+      <p class="release-note">Spot repeated activity, see when an old email comes back to life and find your best sending hour. <a href="#plans">See what’s included</a></p>
       <h2 id="feature-title">What the marks <em>mean.</em></h2>
       <p class="section-intro">Gmail can load images automatically. Mail Tracker now shows possible opens separately and filters out known previews and sender activity.</p>
       <dl class="meaning">
         <div><dt><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>Sent</dt>
           <dd>You sent a tracked message. No open signal has arrived yet.</dd></div>
         <div><dt><svg class="icon" aria-hidden="true"><use href="#possible"/></svg>Possible open</dt>
-          <dd>An image loaded. Get one optional alert per email. Only a receipt counts as confirmation.</dd></div>
+          <dd>An image loaded. Optional alerts flag first and repeated activity. Only a receipt counts as confirmation.</dd></div>
         <div><dt><svg class="icon" aria-hidden="true"><use href="#checks"/></svg>Opened</dt>
           <dd>A receipt or matching reply confirmed activity for a recipient.</dd></div>
         <div><dt><svg class="icon" aria-hidden="true"><use href="#local"/></svg>Opened locally</dt>
@@ -134,7 +135,7 @@
       </svg>
       <div>
         <h2 id="studio-title">Email templates <em>&amp; signatures</em></h2>
-        <p>Choose a layout or create your own template with blocks or HTML. Add a logo or animated GIF by direct link. Save a signature and insert it automatically in Gmail.</p>
+        <p>Choose a layout or create your own template with blocks or HTML. Upload a photo or logo, or add an animated GIF by direct link. Save a signature and insert it automatically in Gmail.</p>
       </div>
     </section>
 
@@ -190,6 +191,7 @@
             <tr><th scope="row">On confirmation</th><td>Gmail updates the check marks. You can get an alert and a tone.</td><td>Settings → Notification sounds</td></tr>
             <tr><th scope="row">When a reply arrives</th><td>Optional Gmail sync checks for matching confirmation replies while your browser is running.</td><td>Settings → Connect Gmail</td></tr>
             <tr><th scope="row">At your deadline</th><td>Get a reminder every time, only if there’s no confirmed open, or only if there’s no click.</td><td>Emails &amp; Activity → Message details</td></tr>
+            <tr><th scope="row">After repeated activity</th><td>Enable alerts for three possible opens within the first 10 minutes or a new signal a week after the first. These signals can come from automated image loads.</td><td>Settings → Focus &amp; privacy</td></tr>
             <tr><th scope="row">During study time</th><td>Pause alerts for 25, 50 or 90 minutes, or schedule daily quiet hours.</td><td>Settings → Focus &amp; privacy</td></tr>
           </tbody>
         </table>
@@ -197,66 +199,146 @@
     </section>
 
     <section class="info-section wrap" id="compare" aria-labelledby="compare-title">
-      <h2 id="compare-title">Compare <em>Gmail trackers.</em></h2>
-      <p class="section-intro">The first row shows what each entry plan includes. The rows below cover selected features across free and paid plans.</p>
-      <div class="table-shell">
-        <table class="comparison" aria-labelledby="compare-title">
-          <thead><tr><th scope="col">Feature</th><th scope="col"><img src="brand/mail-tracker-icon.svg" alt="" width="25" height="25">Mail Tracker</th><th scope="col">Mailsuite</th><th scope="col">Streak</th><th scope="col">Right Inbox</th></tr></thead>
+      <h2 id="compare-title">What counts as <em>an open?</em></h2>
+      <p class="section-intro">An email app can load a picture before anyone reads the message. Mail Tracker labels that a <strong>possible open</strong> and waits for a receipt or a matching reply to confirm it.</p>
+      <div class="matrix-tools">
+        <p>Entry plans compared</p>
+        <fieldset class="rivals">
+          <legend>Compare Mail Tracker with</legend>
+          <label><input type="radio" name="rival" value="mailsuite" checked>Mailsuite</label>
+          <label><input type="radio" name="rival" value="streak">Streak</label>
+          <label><input type="radio" name="rival" value="right">Right Inbox</label>
+        </fieldset>
+        <a href="#plans">Compare our plans <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="matrix-frame">
+        <table class="matrix comparison" aria-labelledby="compare-title" aria-describedby="comparison-key">
+          <thead><tr>
+            <th scope="col">Gmail tools</th>
+            <th scope="col"><img src="brand/mail-tracker-icon.svg" alt="" width="23" height="23">Mail Tracker<small>Basic</small></th>
+            <th scope="col">Mailsuite<small>Free</small></th>
+            <th scope="col">Streak<small>Free tools</small></th>
+            <th scope="col">Right Inbox<small>Limited</small></th>
+          </tr></thead>
           <tbody>
-            <tr><th scope="row">Entry plan</th>
-              <td data-app="Mail Tracker">Basic · 7 tracked emails a week for 20 MAD/month</td>
-              <td data-app="Mailsuite">Free · Unlimited tracking with first-open history</td>
-              <td data-app="Streak">Free · Email and link tracking included</td>
-              <td data-app="Right Inbox">Free · 5 tracked emails a month</td></tr>
-            <tr><th scope="row">Activity in Gmail</th>
-              <td data-app="Mail Tracker">Possible opens, local views, confirmations and clicks</td>
-              <td data-app="Mailsuite">Double checks, repeat-open alerts and clicks</td>
-              <td data-app="Streak">Email views and tracked links</td>
-              <td data-app="Right Inbox">Open and link click tracking</td></tr>
-            <tr><th scope="row">Follow-ups</th>
-              <td data-app="Mail Tracker">Personal reminders based on opens or clicks</td>
-              <td data-app="Mailsuite">Alerts when a reply is overdue</td>
-              <td data-app="Streak">Mail merge follow-ups if there’s no reply</td>
-              <td data-app="Right Inbox">Reminders and automated email sequences</td></tr>
-            <tr><th scope="row">Reusable content</th>
-              <td data-app="Mail Tracker">Block and HTML templates, automatic signatures</td>
-              <td data-app="Mailsuite">Templates and personalized mail merge</td>
-              <td data-app="Streak">Reusable snippets and mail merge</td>
-              <td data-app="Right Inbox">Templates and multiple signatures</td></tr>
-            <tr><th scope="row">Other tools</th>
-              <td data-app="Mail Tracker">Study timers, quiet hours and custom tones</td>
-              <td data-app="Mailsuite">PDF tracking and e-signatures</td>
-              <td data-app="Streak">CRM pipelines and team sharing</td>
-              <td data-app="Right Inbox">Recurring emails and private notes</td></tr>
+            <tr><th scope="row">Monthly price</th><td>20 MAD</td><td>Free</td><td>Free</td><td>Free</td></tr>
+            <tr><th scope="row">Tracked emails</th><td>7 per week</td><td>Unlimited</td><td>Included</td><td>5 per month</td></tr>
+            <tr><th scope="row">Open tracking</th><td>Possible and confirmed</td><td>Pixel opens</td><td>Pixel views</td><td>Opens and times</td></tr>
+            <tr><th scope="row">Link tracking</th><td>Within send limit</td><td>10 emails</td><td>Included</td><td>Within send limit</td></tr>
+            <tr><th scope="row">Reusable content</th><td>1 template and 1 signature</td><td>Templates on paid plan</td><td>Snippets</td><td>5 templates and 5 signatures</td></tr>
+            <tr><th scope="row">Tracking history</th><td>Latest 200 messages in dashboard</td><td>First open only</td><td>Views per email</td><td>Open counts and times</td></tr>
+            <tr><th scope="row">Export tracking to CSV</th><td>Included</td><td>Paid plan</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row">Mail merge</th><td>Not included</td><td>Paid plan</td><td>50 per day</td><td>Paid plan</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="band"><th scope="rowgroup" colspan="5"><svg class="icon" aria-hidden="true"><use href="#checks"/></svg> A closer look at confirmations</th></tr>
+            <tr><th scope="row">What an image load tells you</th><td>Possible activity only</td><td>Can count as an open</td><td>Can count as a view</td><td>—</td></tr>
+            <tr><th scope="row">Request confirmation via Google</th><td>Optional in Gmail</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row">Separate local activity</th><td>Linked second inbox</td><td>—</td><td>—</td><td>—</td></tr>
+            <tr><th scope="row">Best hour by confirmed opens</th><td>Local time</td><td>—</td><td>—</td><td>—</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="references">Selected features from the providers’ pages, checked 20 December 2026.
-        <a href="https://mailsuite.com/en/pricing">Mailsuite</a>
-        <a href="https://www.streak.com/pricing">Streak</a>
-        <a href="https://support.streak.com/en/articles/2348155-mail-merge-with-automatic-follow-up">Streak follow-ups</a>
-        <a href="https://www.rightinbox.com/pricing">Right Inbox</a>
-        <a href="https://www.rightinbox.com/features/email-tracking">Right Inbox tracking</a>
-      </p>
+      <p class="fineprint" id="comparison-key">A dash means the cited pages don’t specify this feature for that plan. It may still be available. Plans and limits can change.</p>
+      <details class="comparison-sources">
+        <summary>Where these comparisons come from</summary>
+        <p class="references">
+          <a href="https://mailsuite.com/en/pricing">Mailsuite plans</a>
+          <a href="https://mailsuite.com/hc/en-us/articles/360005942237-What-is-the-difference-between-an-Open-and-a-Click">Mailsuite opens</a>
+          <a href="https://mailsuite.com/hc/en-us/articles/360005927238-The-Mailsuite-Mailtrack-dashboard">Mailsuite exports</a>
+          <a href="https://www.streak.com/pricing">Streak plans</a>
+          <a href="https://support.streak.com/en/articles/2447759-how-does-email-tracking-work">Streak views</a>
+          <a href="https://www.rightinbox.com/pricing">Right Inbox plans</a>
+          <a href="https://www.rightinbox.com/features/email-tracking">Right Inbox tracking</a>
+        </p>
+      </details>
     </section>
 
     <section class="info-section wrap" id="plans" aria-labelledby="plans-title">
-      <h2 id="plans-title">Plans for <em>your inbox.</em></h2>
-      <p class="section-intro">One download for all three plans. Your administrator assigns your plan. There’s no checkout or automatic billing.</p>
-      <div class="table-shell">
-        <table class="plans" aria-labelledby="plans-title">
-          <thead><tr><th scope="col">Plan</th><th scope="col">Basic</th><th scope="col">Pro</th><th scope="col">Pro Max</th></tr></thead>
+      <h2 id="plans-title">Compare <em>our plans.</em></h2>
+      <p class="section-intro">Every plan includes confirmation requests, click tracking and reports. Choose based on how often you send and how many designs you save.</p>
+      <div class="matrix-tools">
+        <p>Monthly plans in Moroccan dirhams</p>
+        <label class="diff-switch"><input type="checkbox" id="differences" aria-controls="plan-grid">Show differences only</label>
+      </div>
+      <div class="matrix-frame">
+        <table class="matrix plans" id="plan-grid" aria-labelledby="plans-title" aria-describedby="plan-terms">
+          <thead><tr>
+            <th scope="col">Our plans</th>
+            <th scope="col">Basic<small>Weekly limit</small></th>
+            <th scope="col">Pro<small>Daily limit</small></th>
+            <th scope="col">Pro Max<small>Unlimited tracking</small></th>
+          </tr></thead>
           <tbody>
             <tr class="prices"><th scope="row">Per month</th><td>20 <small>MAD</small></td><td>50 <small>MAD</small></td><td>70 <small>MAD</small></td></tr>
             <tr><th scope="row">Tracked emails</th><td>7 per week</td><td>10 per day</td><td>Unlimited</td></tr>
             <tr><th scope="row">Saved templates</th><td>1</td><td>5</td><td>20</td></tr>
             <tr><th scope="row">Saved signatures</th><td>1</td><td>3</td><td>20</td></tr>
-            <tr><th scope="row">Dashboard ads</th><td>In-app promotions</td><td>None</td><td>None</td></tr>
+            <tr><th scope="row">Ad-free dashboard</th><td><span class="excluded" role="img" aria-label="Not included">×</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+          </tbody>
+          <tbody class="shared-features">
+            <tr class="band"><th scope="rowgroup" colspan="4"><svg class="icon" aria-hidden="true"><use href="#checks"/></svg>Tracking in Gmail</th></tr>
+            <tr><th scope="row">Sent and opened check marks</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Separate possible opens<small>An image request alone never confirms a reader.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Confirmation by matching reply</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Request a Google confirmation<small>Recipients can confirm without installing Mail Tracker.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Opt-in receipt sharing</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Local view for a linked second inbox</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Open history by recipient<small>One confirmation per recipient.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Filter known previews and sender activity</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+          </tbody>
+          <tbody class="shared-features">
+            <tr class="band"><th scope="rowgroup" colspan="4"><svg class="icon" aria-hidden="true"><use href="#listen"/></svg>Alerts and follow-ups</th></tr>
+            <tr><th scope="row">Desktop notifications</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Possible open alert</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Repeated activity alert <span class="just-added">New</span><small>Three signals within 10 minutes of the first.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Activity on an older email <span class="just-added">New</span><small>A new signal at least 7 days after the first.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Link click alerts</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Reminder if there’s no confirmed open</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Reminder if there’s no click</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Scheduled personal reminders<small>You decide whether to send a follow-up.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+          </tbody>
+          <tbody class="shared-features">
+            <tr class="band"><th scope="rowgroup" colspan="4"><svg class="icon" aria-hidden="true"><use href="#link"/></svg>Links and reports</th></tr>
+            <tr><th scope="row">Track eligible links</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Review the destination before continuing</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Today, 7-day and 30-day reports <span class="just-added">New</span><small>Based on send dates for up to 200 recent emails.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Best local hour to send <span class="just-added">New</span><small>Uses hours with at least 3 sends and 1 confirmed open.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Activity timeline</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Search and filter sent messages</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Star important emails</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Export filtered activity to CSV</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Per-message recipient CSV</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+          </tbody>
+          <tbody class="shared-features">
+            <tr class="band"><th scope="rowgroup" colspan="4"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Email studio</th></tr>
+            <tr><th scope="row">Templates built with blocks or HTML</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Reusable signature designs</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Insert a default signature automatically</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Photos and logos<small>Images are compressed locally before upload. Anyone with the link can view them.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Animated GIFs by URL</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Save favorite designs</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+          </tbody>
+          <tbody class="shared-features">
+            <tr class="band"><th scope="rowgroup" colspan="4"><svg class="icon" aria-hidden="true"><use href="#local"/></svg>Privacy and preferences</th></tr>
+            <tr><th scope="row">Private notification previews<small>Hide the subject and recipient in alerts.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Daily quiet hours</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Focus timer<small>Pause alerts for 25, 50 or 90 minutes.</small></th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Skip selected addresses or domains</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Optional tracking disclosure</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">11 notification tones and volume control</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">English, French and Arabic</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
+            <tr><th scope="row">Light, dark and system themes</th><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td><td><span class="included" role="img" aria-label="Included">✓</span></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="fineprint">Basic resets on Monday at midnight and Pro resets daily at midnight, Morocco time.<br>At the tracking limit, Gmail still sends your email without tracking.</p>
-      <a class="pill primary" href="#download">Choose your browser <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <p class="fineprint" id="plan-terms">Basic resets each Monday at midnight and Pro resets daily at midnight, Morocco time. Gmail still sends without tracking when you reach your limit. Gmail’s own sending limits apply to every plan.</p>
+      <div class="plan-end">
+        <div><h3>One extension for every plan</h3>
+          <p>Install once and sign in with Google. Your administrator approves your account and sets your plan. No automatic billing.</p>
+        </div>
+        <a class="pill primary" href="#download">Choose your browser <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
     </section>
 
     <section class="faq wrap" id="faq" aria-labelledby="faq-title">
