@@ -1,12 +1,12 @@
 {
-  "version": "0.9.11",
-  "latest_version": "0.9.11",
+  "version": "0.9.12",
+  "latest_version": "0.9.12",
   "release_date": "2026-12-21",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.11.zip",
-  "sha256": "105928e898f80e8af4fa77d6086e663e02aa0c337752fad842ccadff6a387ce1",
-  "changelog": "Gmail open alerts now work with private previews enabled.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.11.zip",
-  "firefox_sha256": "1450bf86e7e8a84cde8216bb13542a656dba84026ef6d9460ecd9e2e69d5fa4f",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.11.zip",
-  "safari_sha256": "ebba1beed4f4b3c3fc56ee6e034917fcf29bf6b4fb209622f2a52b53b656c452"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.12.zip",
+  "sha256": "7d97667f1e60543e57b4bccd7978c9a5cbf1202d827060c7bd3fa3ef0b8bcce4",
+  "changelog": "Activity shows separate counts for local views, filtered image requests and confirmed recipients.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.12.zip",
+  "firefox_sha256": "a4023b76eaca23e41544522696fb56aa54b3b8d92aed16f785889634ebda3669",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.12.zip",
+  "safari_sha256": "ec46f28d5b768304fea2a87bdde3f7b115cb7b5c812bcc2ff47ecf69d682d64e"
 }
