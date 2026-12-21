@@ -1,12 +1,12 @@
 {
-  "version": "0.9.6",
-  "latest_version": "0.9.6",
+  "version": "0.9.10",
+  "latest_version": "0.9.10",
   "release_date": "2026-12-21",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.6.zip",
-  "sha256": "d2d4f6b5f808bf3cd5baae7f0afb2fcfa88afcbe534c4ff5a1de0358401cb511",
-  "changelog": "Optional activity alerts and sending reports with local-hour insights.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.6.zip",
-  "firefox_sha256": "e607494ee574d450fb12fb36f96d64a109f0523a0dd97d7d45e40c1a934a966f",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.6.zip",
-  "safari_sha256": "4c07d8aaab4ab52c9a675b9acbfc2dcd8144e5bf3d3ff66977326ea65794deec"
+  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.10.zip",
+  "sha256": "e54f1a0acdc5fb59af279bed9787160e25a0646164fedadd4912f65d9276134c",
+  "changelog": "Hover and keyboard feedback in the dashboard, popup and Gmail studio.",
+  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.10.zip",
+  "firefox_sha256": "8e781934ae692f380bdc91286d4a65a5caf3aa1b80be65a4a6b2b505dede46f8",
+  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.10.zip",
+  "safari_sha256": "e398ad1e69321fcc78960c83fa2166904edca95464e9e652c842a7dd02af34f7"
 }
