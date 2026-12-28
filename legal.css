@@ -1,20 +1,19 @@
-.topbar { display: flex; justify-content: space-between }
-.legal { max-inline-size: 800px; line-height: 1.72; padding-block: 60px 90px; overflow-wrap: anywhere }
-.legal h1 { font-size: clamp(36px,6vw,72px); margin-block: 12px 18px; letter-spacing: -.055em }
-.legal h2 { font-size: clamp(23px,4vw,30px); letter-spacing: -.04em; margin-block: 44px 14px }
-.legal .badge, .legal a { color: var(--violet); font-weight: 680 }
-.legal a { text-decoration: underline; text-underline-offset: 3px }
-.legal p, .legal li, .updated-date { color: #454250 }
-.legal p + p, .legal li + li { margin-block-start: 12px }
-.legal ul { padding-inline-start: 22px }
-.updated-date { font-size: 14px }
-.guarantee-box, .notice-box, .warning-box, .prohibited-box { margin-block: 24px; padding: clamp(18px,4vw,32px); border-radius: 22px; background: #eee7ff }
-.warning-box { background: #ffefbc }
-.prohibited-box { background: #ffebde }
-.guarantee-title, .notice-title { font-weight: 700; margin-block-end: 12px }
-.guarantee-title svg { vertical-align: middle; margin-inline-end: 6px }
-.data-table-wrapper { overflow-x: auto; margin-block: 20px; border-radius: 14px; border: 1px solid var(--faint) }
-.legal table { min-inline-size: 620px; border-collapse: collapse; font-size: 14px }
-.legal th { text-align: start; background: #eee7ff }
-.legal th, .legal td { padding: 14px; vertical-align: top; border-block-end: 1px solid var(--faint) }
-@media (max-width: 760px) { .legal { padding-block: 24px 46px } }
+@font-face{font-family:Mail;src:url("brand/dm-sans.woff2") format("woff2");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#fffefa;color:#211d34;font:17px/1.62 Mail,system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-inline-size:820px;margin-inline:auto;padding-inline:clamp(18px,4vw,42px)}
+header{padding-block:28px 16px}
+header a{display:inline-flex;align-items:center;gap:10px;font-size:21px;text-decoration:none;color:#211d34}
+nav,footer{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:15px}
+nav{margin-block-start:22px;padding-block:16px;border-block:1px solid #e2dee9}
+a{color:#5130ac;font-weight:650;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #6841ca;outline-offset:3px}
+main{padding-block:24px 48px}
+small{font-weight:650;color:#534972}
+h1,h2{line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,58px);margin-block:12px 22px}
+h2{font-size:25px;margin-block:32px 10px}
+p{margin-block:10px;color:#403c50}
+aside{background:#efeaff;padding:18px 22px;border-radius:16px;margin-block:18px}
+footer{padding-block:24px 44px;border-block-start:1px solid #e2dee9}
+@media print{body{font-size:10.7pt;line-height:1.42;background:white}header,nav,footer{display:none}main{padding:0}h1{font-size:27pt}h2{font-size:15pt;margin-block:16px 6px;break-after:avoid}p,aside,li{break-inside:avoid}a{color:inherit}aside{padding:12px;margin-block:10px}small{font-size:9pt}}

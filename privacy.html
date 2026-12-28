@@ -1,167 +1,47 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffefa">
-  <title>Privacy Policy · Mail Tracker</title>
-  <link rel="icon" href="brand/mail-tracker-icon.svg">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="legal.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy · Mail Tracker</title>
+<link rel="icon" href="brand/mail-tracker-icon.svg">
+<link rel="stylesheet" href="legal.css">
 </head>
 <body>
-  <header class="topbar wrap">
-    <a class="logo" href="index.html"><img src="brand/mail-tracker-icon.svg" width="38" height="38" alt="">Mail Tracker</a>
-    <a class="pill top-cta" href="index.html">Back to home</a>
-  </header>
-  <main class="wrap legal">
-    <div class="policy-header">
-    <span class="badge">Mail Tracker · Pulsemail</span>
-    <h1>Privacy Policy</h1>
-    <p class="updated-date">Last updated &amp; effective: December 20, 2026</p>
-  </div>
-
-  <div class="guarantee-box">
-    <div class="guarantee-title">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      Strict Privacy Guarantee: We Never Read Email Bodies
-    </div>
-    <p class="guarantee-body">
-      <strong>Pulsemail / OmniTrack strictly does not read, process, store, or transmit the body content of your emails or your email attachments.</strong>
-      The extension adds tracking controls to Gmail and optionally checks for requested confirmation replies.
-    </p>
-  </div>
-
-  <section class="section-block">
-    <h2>1. Overview and Core Purpose</h2>
-    <p>
-      Pulsemail (also known as OmniTrack) is a browser extension and dashboard designed to provide real-time open and click tracking analytics for outgoing emails sent via Gmail. We are committed to transparency, data minimization, and user privacy in strict accordance with the Google Chrome Web Store Developer Program Policies and User Data FAQ.
-    </p>
-  </section>
-
-  <section class="section-block">
-    <h2>2. Data We Process and Collect</h2>
-    <p>We adhere strictly to the principle of data minimization. We only collect the minimal technical metadata required to correlate tracking signals:</p>
-
-    <div class="data-table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th>Data Category</th>
-            <th>Specific Data Items</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Recipient Metadata</strong></td>
-            <td>Recipient email addresses (To, Cc, Bcc)</td>
-            <td>To attribute open signals and click events to specific individual recipients in group or single emails.</td>
-          </tr>
-          <tr>
-            <td><strong>Message Metadata</strong></td>
-            <td>Subject line, Sent timestamp</td>
-            <td>To display and organize your tracked emails list in your personal dashboard.</td>
-          </tr>
-          <tr>
-            <td><strong>Event Activity Signals</strong></td>
-            <td>Open timestamp, click timestamp, target link URL</td>
-            <td>To notify you when an email is opened or a link/PDF is clicked.</td>
-          </tr>
-          <tr>
-            <td><strong>Device &amp; Browser Category</strong></td>
-            <td>Parsed OS name (e.g. Windows, macOS, iOS, Android) &amp; Browser name (e.g. Chrome, Safari)</td>
-            <td>Parsed strictly from the standard HTTP User-Agent header when the tracking pixel/link is requested. We <strong>never</strong> perform browser fingerprinting.</td>
-          </tr>
-          <tr>
-            <td><strong>Local personalization</strong></td>
-            <td>Templates, signature designs, Google portrait URLs and optional backup photos</td>
-            <td>Stored in this browser by account. Google images load from Google when available. Backup photos stay local. When you insert a template or signature, it becomes part of your Gmail draft.</td>
-          </tr>
-          <tr>
-            <td><strong>Account Credentials</strong></td>
-            <td>Google email, access decision, session identifiers and random browser installation ID</td>
-            <td>Google verifies your address. Supabase checks the identity token, keeps a one-time challenge digest and manages account sessions, approval and browser binding.</td>
-          </tr>
-          <tr>
-            <td><strong>Optional Gmail sync</strong></td>
-            <td>Gmail metadata, mailbox change signals and confirmation replies</td>
-            <td>With separate permission the extension checks new inbox senders and subjects. Only matching confirmation references and addresses are submitted to Supabase for validation. Google Pub/Sub delivers mailbox addresses and history identifiers to our verifier. For active accounts we store a change timestamp. A history cursor stays in your browser. Gmail access tokens stay in browser session storage until expiry or disconnection. Stop in Settings or revoke permission in your Google Account. Google may deliver change signals until its watch expires. We discard inactive signals.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section-block">
-    <h2>3. What We Never Access or Collect</h2>
-    <p>To preserve your privacy and your recipients’ confidentiality, Pulsemail guarantees that it will <strong>NEVER</strong>:</p>
-    <ul>
-      <li><strong>Read, inspect, or store your email body text or HTML content.</strong></li>
-      <li><strong>Download incoming message bodies through Gmail sync.</strong></li>
-      <li><strong>Collect or inspect attached documents or files.</strong> (When tracking a PDF link, we only log that the link destination was opened).</li>
-      <li><strong>Access your Google account password, Google Drive, Contacts, or Calendar.</strong></li>
-      <li><strong>Sell, rent, monetize, or trade any user or recipient data to third parties, advertising brokers, or data aggregators.</strong></li>
-    </ul>
-  </section>
-
-  <section class="section-block">
-    <h2>4. How the Tracking Technology Works</h2>
-    <p>
-      <strong>Email studio.</strong> Templates, signatures and profile links stay in this browser until you insert them in Gmail. Google and MageCDN serve library images. External image hosts may receive network requests from previews and email readers. When you choose a file to upload, the editor compresses it locally. A Cloudflare Worker verifies your session with Supabase and saves the compressed image in Cloudflare Workers KV. Anyone with its link can view it. Deleting a local design leaves the image available for sent emails. Image requests may disclose your IP address to the host. The upload contains no message body or recipient list.</p>
-        <p><strong>Student plans.</strong> Your admin assigns a plan. Per-account daily and weekly counters are stored with the service and reset on Morocco time. A Basic dashboard can show a promotion for Pro. No email data is shared with advertisers. No payment details are collected. A tracked link opens a destination review page before you continue.</p>
-        <p><strong>My other Gmail inbox.</strong> On a personal browser you can enter your own second Gmail address in Settings. The extension stores that preference and up to 500 tracked message IDs with their local viewing times on this device. Opening the matching message in that inbox shows a local status on this browser. It does not send a recipient receipt. Changing or removing the configured address clears this local history.</p>
-        <p><strong>Strict open tracking</strong> uses a small image to identify a tracked email. Image and link requests may be logged, but they do not count as confirmed opens from version 0.4.1 onward. A matching quoted reply can confirm interaction with a message when the sender views the conversation. The timestamp reflects confirmation time. An email can be read without triggering a receipt.
-    </p>
-    <p>
-      <strong>Optional Google confirmation</strong> opens a page with the sender address and random request reference. Google Sign-In provides identity information. Only after you confirm do we send the ID token to our Supabase verifier. We check the address against the original recipients and record the matching email and confirmation time for the sender. We do not store the ID token or request inbox access. You can decline by closing the page.
-      <strong>Requested replies</strong> are off by default. If selected, a visible email link includes the sender’s address and a random message reference. It opens a draft in the recipient’s mail app. Sending is optional. Approved recipients using the extension can instead confirm directly within Gmail. This shares the recipient address and confirmation time with the sender without sending a reply. The button requires an explicit click. When the sender opens the reply in Gmail or enables Gmail sync, the extension checks its subject reference and From address against the original recipients. The reference is stored with the tracked message and accepted for 30 days. A matched reply is evidence of interaction, not a verified identity.
-      <strong>Optional read receipts</strong> are off by default. If you enable them in Settings, viewing a tracked message in a focused Gmail tab shares your account email and the confirmation time with the sender. This requires an approved account matching an original recipient. Turn off the setting on this browser to stop future automatic receipts. No message text is collected.
-    </p>
-    <p>
-      <strong>Link &amp; PDF Click Tracking:</strong> When link tracking is enabled, eligible URLs outside signatures are wrapped in a secure tracking redirect. When clicked, the redirect immediately logs the timestamp and redirects the recipient seamlessly to their destination.
-    </p>
-  </section>
-
-  <section class="section-block">
-    <h2>5. Data Security and Storage</h2>
-    <p>
-      تتصل الإضافة بخدمة Supabase عبر HTTPS. تقيّد سياسات أمان الصفوف في PostgreSQL الوصول إلى سجلات التتبع والنشاط.
-    </p>
-  </section>
-
-  <section class="section-block">
-    <h2>6. User Control and Right to Deletion</h2>
-    <p>
-      You remain in full control of your data at all times:
-    </p>
-    <ul>
-      <li><strong>Toggle Tracking:</strong> You can enable or disable tracking per email directly from the compose window pill, or set your default preference in Settings.</li>
-      <li><strong>Delete Specific Emails:</strong> You can delete any individual tracked email record from your dashboard.</li>
-      <li><strong>Delete tracking data:</strong> Use <em>Delete all tracked data</em> in Settings to remove tracked messages and their activity. This action does not delete your account or your Gmail messages.</li>
-    </ul>
-  </section>
-
-  <section class="section-block">
-    <h2>7. Google API &amp; Chrome Web Store Compliance</h2>
-    <p>
-      Pulsemail complies with the Google API Services User Data Policy, including the Limited Use requirements. Our use and transfer to any other app of information received from Google APIs adheres to Google’s policies.
-    </p>
-  </section>
-
-  <section class="section-block">
-    <h2>8. Contact &amp; Questions</h2>
-    <p>
-      Cloudflare Pages delivers public extension downloads and provides backup update checks. It receives standard connection information such as IP address and requested file, without email or tracking records. GitHub Pages remains available for downloads.</p><p>
-      If you have questions, feedback, or data privacy requests regarding this Privacy Policy, please open an issue on our GitHub repository or contact our team through your registered account dashboard.
-    </p>
-  </section>
-  </main>
-  <footer class="wrap">
-    <a class="logo" href="index.html"><img src="brand/mail-tracker-icon.svg" width="32" height="32" alt="">Mail Tracker</a>
-    <a href="privacy.html">Privacy policy</a>
-    <a href="terms.html">Terms of service</a>
-    <a href="index.html#download">Get extension</a>
-  </footer>
-</body>
-</html>
+<header><a href="index.html"><img src="brand/mail-tracker-icon.svg" width="36" height="36" alt="">Mail Tracker</a>
+<nav aria-label="Legal documents"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="rights.html">Data rights & requests</a><a href="copyright.html">Copyright & licenses</a></nav></header>
+<main>
+<small>Mail Tracker · Morocco · Review draft · 28 December 2026</small>
+<h1>Privacy Policy</h1>
+<aside>This notice covers the Mail Tracker browser extension, dashboard, installation site and confirmation pages. It also applies to people who receive tracked messages without installing the extension. <a href="rights.html">Manage tracking or make a request</a>.</aside>
+<section><h2>Who is responsible</h2>
+<p>Oussama Laabidate in Casablanca is the contact for this service. The operator determines how accounts, security, access approvals and support work. Senders decide which messages to track and why. An organization using the service must establish its own responsibilities and agree any required processing terms before use.</p>
+<p>This draft does not establish the final legal identity of the controller, its full service address or a Moroccan CNDP filing reference. No regulatory clearance is claimed. These details and any applicable transfer formalities must be resolved before public use.</p></section>
+<section><h2>Sign-in and account security</h2>
+<p>Google verifies your email. The service uses the verified address, identity token, challenge, account ID, session records, approval status and assigned limits to provide access and prevent abuse. A random installation ID, browser and platform details, time zone and access attempts help enforce the browser restriction. Administrators review access and usage information. Declining sign-in prevents account access. We do not ask for your Google password.</p></section>
+<section><h2>What happens when a sender tracks mail</h2>
+<p>Open and link tracking can start enabled. Check both before sending. For a tracked message the extension uses the sender account, To, Cc and Bcc addresses, subject, time, tracking ID and settings. A local queue retries pending writes to Supabase. The sender sees status and activity in their account. Notifications may expose details on a shared screen. Private alerts reduce this risk.</p>
+<p>The extension works with Gmail controls, headers, tracking references and eligible link destinations. It does not collect message prose or attachment contents. A subject or URL can itself contain private information. Keep sensitive details out of both.</p>
+<p>An embedded image request can record the message ID, time, user agent, source classification and a salted hash derived from the network address. A proxy or scanner can trigger it. Link tracking can record the destination URL, including query parameters, and request metadata before you decide whether to continue. A click does not identify a reader or prove a download.</p></section>
+<section><h2>Confirmations and replies</h2>
+<p>A matching quoted reply may confirm interaction. An approved recipient can enable automatic receipts for a focused Gmail view. An optional Google confirmation shares the verified recipient address and time with the sender after confirmation. A reply may also identify you. There is no obligation to confirm. The linked second inbox feature records up to 500 matching views locally.</p>
+<p>Optional Gmail sync requests <a href="https://developers.google.com/workspace/gmail/api/auth/scopes">gmail.metadata</a>. The extension checks sender and subject headers locally for requested replies and sends matching references and addresses for validation. Google Pub/Sub delivers mailbox and history identifiers for change detection. The service records a change time for active accounts. A cursor stays local. The Gmail access token stays in browser session storage until expiry or disconnection. Watch signals may continue until expiry.</p></section>
+<section><h2>Google data and permitted purposes</h2>
+<p>Mail Tracker’s use and transfer of information received from Google APIs will follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including Limited Use requirements, and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Workspace policy</a>. Google data is restricted to requested features and permitted security or legal needs. No sale, advertising use, credit scoring or general model training is permitted. Human access and disclosures are limited to policy exceptions, such as specific permission, security investigations or legal duties.</p></section>
+<section><h2>Service providers and international processing</h2>
+<p>Supabase provides accounts, database, event notifications and functions. Google provides identity, Gmail and optional sync. Cloudflare serves uploads and some downloads. GitHub Pages and configured site hosts serve web pages. The external contact site is hosted on Vercel. Hosts may process IP addresses, timestamps and technical logs. We may disclose information where law requires it.</p>
+<p>Providers can process data outside Morocco. Exact destinations, onward providers, legal safeguards and applicable CNDP transfer approvals remain to be verified. See the <a href="https://www.cndp.ma/notifier-une-demande-de-transfert-a-letranger/">CNDP transfer procedure</a>.</p></section>
+<section><h2>Studio, website storage and cookies</h2>
+<p>Personal designs, preferences, portraits and reminders use local storage. Inserting a design puts it in Gmail. Administrators can publish designs to the shared library. Recipients of a published design can keep copies. An uploaded image is public to anyone with its link. Deleting a design does not remove the uploaded file.</p>
+<p>Photo previews use bundled images. Drafts, delivered mail, portraits and permitted previews may contact Unsplash, Google, MageCDN or another image host, exposing network details. The installation guide uses session storage for progress. The download page requests public release totals from GitHub. GitHub receives network request details and counts downloads, including repeats. The counter does not identify unique users. Google sign-in can use cookies or browser identity features. Browser controls can limit them and may affect sign-in. The guide does not require advertising cookies.</p></section>
+<section><h2>Retention and security</h2>
+<p>Where scheduled cleanup is running, tracked records become eligible after 30 days since the latest send, open or click. The configured targets are one day for sender-view markers and 30 days for device access logs. These are conditional cleanup rules. Live execution, hosting logs and backup expiry remain unverified.</p>
+<p>Account and access records, support requests, shared designs and uploaded images have no verified automatic deletion deadline. We review them for removal when the purpose ends or on a valid request, subject to legal obligations. Browser data can remain until cleared. Backups may persist after deletion.</p>
+<p>Access checks, encrypted connections and limited sessions reduce risk. No network is risk-free. Report unexpected disclosure promptly. See <a href="rights.html">Data rights</a> for access, correction, objections, account closure and complaints.</p></section>
+<section><h2>Purpose and choice</h2>
+<p>Account operation relies on steps requested by the user and service performance. Security controls protect accounts and prevent misuse, subject to applicable rights. Optional processing requires an appropriate basis and prior consent where required. We will explain material changes and obtain any newly required consent before new uses. See <a href="https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf">Moroccan Law 09-08</a>.</p></section>
+<p><strong>Contact</strong> · Oussama Laabidate, Casablanca, Morocco · <a href="https://laabidate-oussama.vercel.app/contact" rel="noreferrer">official contact page</a></p>
+</main>
+<footer><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="rights.html">Data rights & requests</a><a href="copyright.html">Copyright & licenses</a></footer>
+</body></html>

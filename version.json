@@ -1,12 +1,12 @@
 {
-  "version": "0.9.12",
-  "latest_version": "0.9.12",
-  "release_date": "2026-12-21",
-  "download_url": "https://laabidate.github.io/mail-tracker-app/downloads/omnitrack-extension-v0.9.12.zip",
-  "sha256": "7d97667f1e60543e57b4bccd7978c9a5cbf1202d827060c7bd3fa3ef0b8bcce4",
-  "changelog": "Activity shows separate counts for local views, filtered image requests and confirmed recipients.",
-  "firefox_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-firefox-v0.9.12.zip",
-  "firefox_sha256": "a4023b76eaca23e41544522696fb56aa54b3b8d92aed16f785889634ebda3669",
-  "safari_download_url": "https://laabidate.github.io/mail-tracker-app/downloads/pulsemail-safari-v0.9.12.zip",
-  "safari_sha256": "ec46f28d5b768304fea2a87bdde3f7b115cb7b5c812bcc2ff47ecf69d682d64e"
+  "version": "0.9.14",
+  "latest_version": "0.9.14",
+  "release_date": "2026-12-28",
+  "download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.14/omnitrack-extension-v0.9.14.zip",
+  "sha256": "8c70cc06e7a92c4c42e01d06eddb02bc882ab75227b18d191ca78b1a352ba9a3",
+  "changelog": "Green confirmed-open checks, more reliable receipt updates, six new photo templates, English by default and updated privacy and data rights notices.",
+  "firefox_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.14/pulsemail-firefox-v0.9.14.zip",
+  "firefox_sha256": "c2139bbbbdc0b88b3b5f9be43f5b2b6d0afbca761f6a65008883e0a3289cd548",
+  "safari_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.14/pulsemail-safari-v0.9.14.zip",
+  "safari_sha256": "4c7ee56f511bb49b967d5c58691809f7e6c9c588ea8b83a666c9b096275a6f19"
 }

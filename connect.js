@@ -88,7 +88,10 @@
       return;
     const code = event.data.status;
     if (step === "sending") return finish(Object.hasOwn(outcomes, code) ? outcomes[code] : failed);
-    if (step !== "waiting" || code !== "ready") return;
+    if (step !== "waiting") return;
+    if (code !== "ready") {
+      return finish("This request is invalid or expired. Start again from Mail Tracker.");
+    }
     step = "loading";
     heading.textContent = login ? "Sign in to Mail Tracker" : "Sync requested replies";
     details.textContent = login

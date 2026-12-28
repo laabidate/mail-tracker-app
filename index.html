@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffefa">
   <title>Mail Tracker for Gmail · Download &amp; installation guide</title>
-  <meta name="description" content="Compare Gmail trackers, preview Mail Tracker alerts and explore student plans from 20 MAD a month. Download the desktop extension with a visual setup guide.">
+  <meta name="description" content="Compare Gmail trackers, preview Mail Tracker alerts and explore access plans for adults in Morocco. Download the desktop extension with a visual setup guide.">
   <meta property="og:title" content="Mail Tracker for Gmail">
   <meta property="og:description" content="Choose your desktop browser and follow the illustrated guide to your first tracked email.">
   <meta property="og:type" content="website">
   <link rel="icon" href="brand/mail-tracker-icon.svg">
   <link rel="preload" href="brand/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=14">
   <link rel="stylesheet" href="guide.css">
-  <script defer src="guide.js"></script>
+  <script defer src="guide.js?v=14"></script>
   <script defer src="alerts.js"></script>
 </head>
 <body id="top">
@@ -86,7 +86,7 @@
         </fieldset>
         <p class="mobile-hint">Install on a computer. You can follow the guide on your phone.</p>
         <div class="actions">
-          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.12.zip" download>
+          <a class="pill primary" id="download-file" href="downloads/omnitrack-extension-v0.9.14.zip" download>
             <svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>
             <span id="download-text" aria-live="polite">Download for Chrome</span>
           </a>
@@ -95,16 +95,17 @@
             View install guide
           </button>
         </div>
-        <p class="meta"><a href="#features">New in <span id="version">v0.9.12</span></a> <b>·</b> ZIP <b>·</b> Manual install</p>
-        <p class="access">Sign in with Google after installation. New accounts need approval. <a href="#plans">Plans from 20 MAD/month</a></p>
+        <p class="meta"><a href="#features">New in <span id="version">v0.9.14</span></a> <b>·</b> ZIP <b>·</b> Manual install</p>
+        <p class="release-count"><a id="download-total" href="https://github.com/laabidate/mail-tracker-app/releases/latest" target="_blank" rel="noreferrer" aria-live="polite">View downloads on GitHub</a></p>
+        <p class="access">Sign in with Google after installation. New accounts need approval. <a href="#plans">Access plans · No payments</a></p>
         <p role="alert" id="download-error" hidden></p>
         <noscript>Enable JavaScript for the interactive guide. The same ZIP works with all four desktop browsers.</noscript>
       </div>
     </section>
 
     <section class="features wrap" id="features" aria-labelledby="feature-title">
-      <div class="release-tag">Latest update <span data-release>v0.9.12</span></div>
-      <p class="release-note">See counts and times for local views, possible opens and confirmed recipients in Activity. Review click alerts, recipient confirmations and reports by hour or day. <a href="#templates">Explore Email Studio</a></p>
+      <div class="release-tag">Latest update <span data-release>v0.9.14</span></div>
+      <p class="release-note">Green checks for confirmed opens. Six new photo templates. English by default. <a href="#templates">Explore Email Studio</a></p>
       <h2 id="feature-title">What the marks <em>mean.</em></h2>
       <p class="section-intro">Gmail can load images automatically. Mail Tracker now shows possible opens separately and filters out known previews and sender activity.</p>
       <dl class="meaning">
@@ -224,7 +225,7 @@
             <th scope="col">Right Inbox<small>Limited</small></th>
           </tr></thead>
           <tbody>
-            <tr><th scope="row">Monthly price</th><td>20 MAD</td><td>Free</td><td>Free</td><td>Free</td></tr>
+            <tr><th scope="row">Monthly price</th><td>No sales</td><td>Free</td><td>Free</td><td>Free</td></tr>
             <tr><th scope="row">Tracked emails</th><td>7 per week</td><td>Unlimited</td><td>Included</td><td>5 per month</td></tr>
             <tr><th scope="row">Open tracking</th><td>Possible and confirmed</td><td>Pixel opens</td><td>Pixel views</td><td>Opens and times</td></tr>
             <tr><th scope="row">Link tracking</th><td>Within send limit</td><td>10 emails</td><td>Included</td><td>Within send limit</td></tr>
@@ -261,7 +262,7 @@
       <h2 id="plans-title">Compare <em>our plans.</em></h2>
       <p class="section-intro">Every plan includes confirmation requests, click tracking and reports. Choose based on how often you send and how many designs you save.</p>
       <div class="matrix-tools">
-        <p>Monthly plans in Moroccan dirhams</p>
+        <p>Adults in Morocco · No sales or automatic renewals</p>
         <label class="diff-switch"><input type="checkbox" id="differences" aria-controls="plan-grid">Show differences only</label>
       </div>
       <div class="matrix-frame">
@@ -273,7 +274,7 @@
             <th scope="col">Pro Max<small>Unlimited tracking</small></th>
           </tr></thead>
           <tbody>
-            <tr class="prices"><th scope="row">Per month</th><td>20 <small>MAD</small></td><td>50 <small>MAD</small></td><td>70 <small>MAD</small></td></tr>
+            <tr class="prices"><th scope="row">Illustrative only · Not for sale</th><td>20 <small>MAD</small></td><td>50 <small>MAD</small></td><td>70 <small>MAD</small></td></tr>
             <tr><th scope="row">Tracked emails</th><td>7 per week</td><td>10 per day</td><td>Unlimited</td></tr>
             <tr><th scope="row">Saved templates</th><td>1</td><td>5</td><td>20</td></tr>
             <tr><th scope="row">Saved signatures</th><td>1</td><td>3</td><td>20</td></tr>
@@ -374,7 +375,9 @@
     <a href="#top" class="logo"><img src="brand/mail-tracker-icon.svg" width="32" height="32" alt="">Mail Tracker</a>
     <a href="privacy.html">Privacy policy</a>
     <a href="terms.html">Terms of service</a>
-    <a href="#download">Get extension ↑</a>
+    <a href="rights.html">Data rights</a>
+    <a href="copyright.html">Copyright</a>
+    <a href="https://laabidate-oussama.vercel.app/contact" rel="noreferrer">Contact</a>
   </footer>
 
   <dialog id="guide" aria-labelledby="step-title">

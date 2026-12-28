@@ -463,3 +463,6 @@ footer .logo { margin-inline-end: auto; font-size: 20px }
   .choices img { transition: transform .2s ease-out }
   .choices label:hover img { transform: rotate(-8deg) scale(1.06) }
 }
+
+.release-count { margin-block: 10px 8px; font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums }
+.release-count a { color: #15643c; text-underline-offset: 3px }

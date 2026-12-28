@@ -54,6 +54,39 @@
   let filename = download.href.split("/").pop() || "";
   let digest = "";
   const localFile = location.protocol === "file:";
+  let releaseDownload = false;
+  const releases = "https://github.com/laabidate/mail-tracker-app/releases";
+
+  /** @param {string} version */
+  async function showDownloads(version) {
+    const total = /** @type {HTMLAnchorElement} */ (element("download-total"));
+    const tag = "v" + version;
+    total.href = releases + "/tag/" + tag;
+    try {
+      const response = await fetch("https://api.github.com/repos/laabidate/mail-tracker-app/releases/tags/" + tag, {
+        credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(6000),
+      });
+      if (!response.ok) return;
+      const release = await response.json();
+      if (release.tag_name !== tag || release.draft || !Array.isArray(release.assets)) return;
+      const names = new Set([filename, "pulsemail-firefox-" + tag + ".zip", "pulsemail-safari-" + tag + ".zip"]);
+      let count = 0;
+      let matched = false;
+      for (const asset of release.assets) {
+        if (asset.state !== "uploaded" || !names.delete(asset.name)) continue;
+        if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) return;
+        count += asset.download_count;
+        if (asset.name === filename && asset.digest === "sha256:" + digest) matched = true;
+      }
+      if (!matched) return;
+      total.textContent = count.toLocaleString("en") + " GitHub download" + (count === 1 ? "" : "s") + " · " + tag;
+      total.title = "All browser packages for this version. Repeat downloads count.";
+      download.href = releases + "/download/" + tag + "/" + filename;
+      download.target = "_blank";
+      download.rel = "noopener noreferrer";
+      releaseDownload = true;
+    } catch { /* Keep the verified mirror and the GitHub link on API errors. */ }
+  }
 
   // Use the local release digest to authenticate mirrored files. The extension also uses version.json for remote updates.
   async function loadRelease() {
@@ -68,6 +101,7 @@
       filename = "omnitrack-extension-v" + release.version + ".zip";
       digest = release.sha256.toLowerCase();
       download.href = "downloads/" + filename;
+      void showDownloads(release.version);
       element("version").textContent = "v" + release.version;
       document.querySelectorAll("[data-release]").forEach(node => {
         node.textContent = "v" + release.version;
@@ -243,7 +277,7 @@
   choose(current);
   const ready = loadRelease();
   download.addEventListener("click", async event => {
-    if (localFile) {
+    if (localFile || releaseDownload) {
       showGuide();
       return;
     }
@@ -274,7 +308,7 @@
       }
       return bytes;
       }
-      const fallback = () => verified(download.href, 30000);
+      const fallback = () => verified("downloads/" + filename, 30000);
       const bytes = digest && window.crypto.subtle
         ? await verified("https://mail-tracker-releases.pages.dev/downloads/" + filename, 8000).catch(fallback)
         : await fallback();

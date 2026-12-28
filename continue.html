@@ -5,9 +5,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Review link · Mail Tracker</title>
 <style>
-body{font:16px/1.6 system-ui;background:#f4f1ff;color:#201934;display:grid;place-items:center;min-height:95vh;margin:0}
-main{max-width:min(440px,75vw);background:white;padding:32px;border-radius:24px;box-shadow:0 12px 56px #5033af15}
-b{color:#5532be}p{overflow-wrap:anywhere}a{display:inline-block;background:#5532be;color:white;padding:12px 24px;border-radius:40px;text-decoration:none}a[hidden]{display:none}
+body{font:16px/1.6 system-ui;background:#f4f1ff;color:#201934;display:grid;place-items:center;min-block-size:95svh;margin:0;padding:16px;box-sizing:border-box}
+main{max-inline-size:min(440px,90vw);background:white;padding:32px;border-radius:24px;box-shadow:0 12px 56px #5033af15}
+b{color:#5532be}p{overflow-wrap:anywhere}a{display:inline-block;background:#5532be;color:white;padding-block:12px;padding-inline:24px;border-radius:40px;text-decoration:none}a[hidden]{display:none}a:focus-visible{outline:2px solid #5532be;outline-offset:2px}
 </style></head><body><main><b>Mail Tracker</b><h1>Review this link</h1>
-<p>Only continue if you recognize the destination and trust the sender.</p><p id="url">This link is unavailable.</p>
-<a id="go" rel="noreferrer noopener" hidden>Continue</a></main><script src="continue.js"></script></body></html>
+<p>Only continue if you recognize the destination and trust the sender.</p><p id="url" role="status" aria-live="polite">This link is unavailable.</p>
+<a id="go" rel="noreferrer noopener" hidden>Continue</a><p>A link request may have been recorded before this page appeared. <a href="rights.html" style="background:none;color:#5130ac;padding:0">Your data rights</a></p></main><script src="continue.js"></script></body></html>
