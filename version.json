@@ -1,12 +1,12 @@
 {
-  "version": "0.9.16",
-  "latest_version": "0.9.16",
-  "release_date": "2026-12-28",
-  "download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.16/omnitrack-extension-v0.9.16.zip",
-  "sha256": "386daeed4e68808ae4f1fcc828489887f58dc79fdd0fa39e9dbda9e95d03f0ab",
-  "changelog": "Improved Gmail send capture, tracking list updates, Sent badges and open alerts. Request receipts directly from the compose toolbar for mobile confirmation.",
-  "firefox_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.16/pulsemail-firefox-v0.9.16.zip",
-  "firefox_sha256": "55fc232f9d03285978bc6c40aa5c279541cdde63b8262c0f40f6d003f1d12b5d",
-  "safari_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.16/pulsemail-safari-v0.9.16.zip",
-  "safari_sha256": "843fc2d0917fe9f83cd7dc8eaa66465927e1e6514789b1531c126df00d23d912"
+  "version": "0.9.17",
+  "latest_version": "0.9.17",
+  "release_date": "2027-01-01",
+  "download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.17/omnitrack-extension-v0.9.17.zip",
+  "sha256": "fa53b8f25a04e6180658df66e1dbaa5627882e9a73a2e6a989511b2da14b71af",
+  "changelog": "Wait for Gmail’s sent notification and Undo window before tracking. Restore draft links, skip sensitive destinations, protect queued mail and recover recent receipt confirmations after sync gaps.",
+  "firefox_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.17/pulsemail-firefox-v0.9.17.zip",
+  "firefox_sha256": "1650bc6127cc378b7bad7f8d558e639b4259a4805f13b9a5a4e76b85dbfd26d9",
+  "safari_download_url": "https://github.com/laabidate/mail-tracker-app/releases/download/v0.9.17/pulsemail-safari-v0.9.17.zip",
+  "safari_sha256": "5c57718621fb612c36a078e0a891d26373db347ee05fea6e8dbe111953be1fa7"
 }
